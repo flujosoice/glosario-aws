@@ -22,7 +22,7 @@ source:
   monolith: false
   schema_source: database/source
 target:
-  aws_region: us-west-2
+  aws_region: us-east-1
   api_endpoint_type: REGIONAL
   frontend_hosting: amplify-static
   lambda:

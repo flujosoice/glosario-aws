@@ -21,7 +21,7 @@ project:
 frontend:
   primary_color: "#1f2937"
 target:
-  aws_region: us-west-2
+  aws_region: us-east-1
 roles: [procesos, consulta]
 requirements:
   - id: RF-01

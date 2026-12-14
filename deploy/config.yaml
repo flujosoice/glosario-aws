@@ -2,7 +2,7 @@
 # Para usar una VPC existente: create_network: false + existing_vpc_id + existing_private_subnet_ids
 # (subredes privadas con salida a Internet por NAT).
 service_hours:
-  enabled: true
+  enabled: false
   timezone: America/Costa_Rica
   warmup: 04:45
   start: 05:00
@@ -10,12 +10,19 @@ service_hours:
   days: '*'
 environments:
   dev:
-    create_network: true
-    vpc_cidr: 10.40.0.0/16
+    create_network: false
+    existing_vpc_id: vpc-0ccacdacc538449f3
+    existing_private_subnet_ids:
+      - subnet-0c632929459884e89
+      - subnet-014a0b74bd79a5367
     use_rds_proxy: false
-    db_min_capacity: 0.5
-    db_max_capacity: 2
-    db_engine_version: '16.15'
+    existing_db_cluster_id: may-sbx-dms-integrations
+    existing_db_endpoint: may-sbx-dms-integrations.cm1kkqu6qbjk.us-east-1.rds.amazonaws.com
+    existing_db_security_group_id: sg-0104b711dbdc22b25
+    existing_db_master_secret_arn: arn:aws:secretsmanager:us-east-1:331384579644:secret:rds!db-95ec9e33-2066-48fb-aa44-3f89361a6a3e-sSWSIA
+    db_min_capacity: 0.0
+    db_max_capacity: 8
+    db_engine_version: '17.9'
   qa:
     create_network: true
     vpc_cidr: 10.41.0.0/16

@@ -6,7 +6,7 @@ parallel = true
 
 [dev.deploy.parameters]
 stack_name = "dev-glosario-api"
-region = "us-west-2"
+region = "us-east-1"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM"
 resolve_s3 = true
@@ -32,7 +32,7 @@ parallel = true
 
 [qa.deploy.parameters]
 stack_name = "qa-glosario-api"
-region = "us-west-2"
+region = "us-east-1"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM"
 resolve_s3 = true
@@ -58,7 +58,7 @@ parallel = true
 
 [prod.deploy.parameters]
 stack_name = "prod-glosario-api"
-region = "us-west-2"
+region = "us-east-1"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM"
 resolve_s3 = true

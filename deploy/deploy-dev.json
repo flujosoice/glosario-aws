@@ -1,6 +1,7 @@
 {
   "env": "dev",
-  "started_at": "2026-10-30T19:35:32+00:00",
+  "region": "us-east-1",
+  "started_at": "2026-12-14T19:55:00+00:00",
   "steps": [
     {
       "step": "verificación del proyecto",
@@ -10,28 +11,28 @@
     {
       "step": "plataforma",
       "status": "OK",
-      "detail": "dev-glosario-platform · Aurora dev-glosario-aurora · frontend https://dev.d11mn7uw1xww2a.amplifyapp.com"
+      "detail": "dev-glosario-platform · VPC vpc-0ccacdacc538449f3 · RDS DM Integraciones may-sbx-dms-integrations (PG 17.9, SG sg-0104b711dbdc22b25) · Lambda SG sg-028a23113e9fe4212 · frontend https://dev.d1ztuq0kb8fsky.amplifyapp.com"
     },
     {
       "step": "base de datos",
       "status": "OK",
-      "detail": "may_dev_glosario_db: provisioning, schema, 0 cambios, datos, validación TOTAL_FALTA=0"
+      "detail": "may_dev_glosario_db (may_dev_glosario_sch_core): provisioning + pg_dump/pg_restore desde dev-desarrollos-medida-aurora hacia may-sbx-dms-integrations, validación TOTAL_FALTA=0, 0 diferencias en 15 tablas/4 funciones/6 secuencias (build 0fa7cbd3-360f-4040-86d0-557f588b6a20)"
     },
     {
       "step": "backend",
       "status": "OK",
-      "detail": "dev-glosario-api · código 19b8e72e20a735bf · API https://t7xjnt2v5e.execute-api.us-west-2.amazonaws.com/dev"
+      "detail": "dev-glosario-api · código c1111d91442d1285 · API https://wp56pmk0ya.execute-api.us-east-1.amazonaws.com/dev"
     },
     {
       "step": "frontend",
       "status": "OK",
-      "detail": "https://dev.d11mn7uw1xww2a.amplifyapp.com"
+      "detail": "https://dev.d1ztuq0kb8fsky.amplifyapp.com (Amplify d1ztuq0kb8fsky, job 1)"
     },
     {
-      "step": "horario de servicio",
+      "step": "verificación en vivo",
       "status": "OK",
-      "detail": "{\"action\": \"start\", \"cluster_before\": \"available\", \"cluster\": \"available\", \"functions\": 24}"
+      "detail": "GET /health=200 ok · /terms=1246 · /catalogs=24 etiquetas, 4 maestros · /me (admin)=true · /admin/dictionary-matches=171 · /sync-runs=4 · frontend HTTP 200"
     }
   ],
-  "finished_at": "2026-10-30T19:52:34+00:00"
+  "finished_at": "2026-12-14T20:05:40+00:00"
 }

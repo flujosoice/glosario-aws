@@ -1,0 +1,480 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: GLOSARIO - plataforma ligera en Virginia (reutiliza VPC y Aurora compartido dev-desarrollos-medida-aurora, sin crear VPC, Aurora ni ServiceHours)
+Metadata:
+  cfn-lint:
+    config:
+      ignore_checks:
+        - W1030
+Parameters:
+  Environment:
+    Type: String
+    AllowedValues: [dev, qa, prod]
+  EnvironmentTag:
+    Type: String
+    AllowedValues: [DEV, QA, PROD]
+  ProjectSlug:
+    Type: String
+    Default: glosario
+    AllowedPattern: '^[a-z][a-z0-9-]{1,30}$'
+  ProjectLabel:
+    Type: String
+    Default: GLOSARIO
+  DbName:
+    Type: String
+    Default: may_dev_glosario_db
+  AppUser:
+    Type: String
+    Default: usr_glosario_app
+  ReportUser:
+    Type: String
+    Default: usr_glosario_report
+  DeployUser:
+    Type: String
+    Default: usr_glosario_deploy
+  DbaUser:
+    Type: String
+    Default: usr_glosario_dba
+  ExistingVpcId:
+    Type: AWS::EC2::VPC::Id
+  ExistingPrivateSubnetIds:
+    Type: List<AWS::EC2::Subnet::Id>
+  ExistingDbClusterId:
+    Type: String
+  ExistingDbEndpoint:
+    Type: String
+  ExistingDbSecurityGroupId:
+    Type: AWS::EC2::SecurityGroup::Id
+  ExistingDbMasterSecretArn:
+    Type: String
+Conditions:
+  IsProduction: !Equals [!Ref Environment, prod]
+Resources:
+  LambdaSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: !Sub '${ProjectLabel} - Lambdas y runner de BD'
+      VpcId: !Ref ExistingVpcId
+      SecurityGroupEgress:
+        - IpProtocol: '-1'
+          CidrIp: 0.0.0.0/0
+          Description: Salida a AWS e Internet via NAT compartido
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '${Environment}-${ProjectSlug}-lambda-sg'
+
+  SharedDatabaseIngressFromLambda:
+    Type: AWS::EC2::SecurityGroupIngress
+    Properties:
+      GroupId: !Ref ExistingDbSecurityGroupId
+      IpProtocol: tcp
+      FromPort: 5432
+      ToPort: 5432
+      SourceSecurityGroupId: !Ref LambdaSecurityGroup
+      Description: !Sub '${Environment}-${ProjectSlug}: Lambdas y runner de BD'
+
+  AppDbSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/db/app'
+      Description: !Sub '${ProjectLabel} ${Environment} - usuario de la aplicacion (rw)'
+      GenerateSecretString:
+        SecretStringTemplate: !Sub '{"username": "${AppUser}"}'
+        GenerateStringKey: password
+        PasswordLength: 32
+        RequireEachIncludedType: true
+        ExcludeCharacters: "\"'`\\/@ :;{}[]$&|<>"
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '/${Environment}/${ProjectSlug}/db/app'
+
+  ReportDbSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/db/report'
+      Description: !Sub '${ProjectLabel} ${Environment} - usuario de reportes (ro)'
+      GenerateSecretString:
+        SecretStringTemplate: !Sub '{"username": "${ReportUser}"}'
+        GenerateStringKey: password
+        PasswordLength: 32
+        RequireEachIncludedType: true
+        ExcludeCharacters: "\"'`\\/@ :;{}[]$&|<>"
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '/${Environment}/${ProjectSlug}/db/report'
+
+  DeployDbSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/db/deploy'
+      Description: !Sub '${ProjectLabel} ${Environment} - usuario de despliegue (ddl)'
+      GenerateSecretString:
+        SecretStringTemplate: !Sub '{"username": "${DeployUser}"}'
+        GenerateStringKey: password
+        PasswordLength: 32
+        RequireEachIncludedType: true
+        ExcludeCharacters: "\"'`\\/@ :;{}[]$&|<>"
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '/${Environment}/${ProjectSlug}/db/deploy'
+
+  DbaDbSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/db/dba'
+      Description: !Sub '${ProjectLabel} ${Environment} - usuario DBA (admin)'
+      GenerateSecretString:
+        SecretStringTemplate: !Sub '{"username": "${DbaUser}"}'
+        GenerateStringKey: password
+        PasswordLength: 32
+        RequireEachIncludedType: true
+        ExcludeCharacters: "\"'`\\/@ :;{}[]$&|<>"
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '/${Environment}/${ProjectSlug}/db/dba'
+
+  WebApp:
+    Type: AWS::Amplify::App
+    Properties:
+      Name: !Sub '${Environment}-${ProjectSlug}-web'
+      Platform: WEB
+      Description: !Sub '${ProjectLabel} - frontend (${Environment})'
+      CustomRules:
+        - Source: '</^[^.]+$|\.(?!(css|gif|ico|jpg|jpeg|js|png|txt|svg|woff|woff2|ttf|map|json|webp)$)([^.]+$)/>'
+          Target: /index.html
+          Status: '200'
+      CustomHeaders: !Sub |
+        customHeaders:
+          - pattern: '**'
+            headers:
+              - key: Strict-Transport-Security
+                value: max-age=31536000; includeSubDomains
+              - key: X-Content-Type-Options
+                value: nosniff
+              - key: Referrer-Policy
+                value: strict-origin-when-cross-origin
+              - key: Permissions-Policy
+                value: camera=(), microphone=(), geolocation=()
+              - key: Content-Security-Policy
+                value: >-
+                  default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://*.execute-api.${AWS::Region}.amazonaws.com; frame-ancestors 'self' https://*.mayoreo.biz; base-uri 'self'; form-action 'self'
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '${Environment}-${ProjectSlug}-web'
+
+  WebBranch:
+    Type: AWS::Amplify::Branch
+    Properties:
+      AppId: !GetAtt WebApp.AppId
+      BranchName: !Ref Environment
+      EnableAutoBuild: false
+      Stage: !If [IsProduction, PRODUCTION, DEVELOPMENT]
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '${Environment}-${ProjectSlug}-web-${Environment}'
+
+  ArtifactsBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      LifecycleConfiguration:
+        Rules:
+          - Id: expire-artifacts
+            Status: Enabled
+            ExpirationInDays: 60
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '${Environment}-${ProjectSlug}-artifacts'
+
+  ArtifactsBucketTlsOnly:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref ArtifactsBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: '*'
+            Action: 's3:*'
+            Resource:
+              - !GetAtt ArtifactsBucket.Arn
+              - !Sub '${ArtifactsBucket.Arn}/*'
+            Condition:
+              Bool:
+                aws:SecureTransport: 'false'
+
+  DbRunnerLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/codebuild/${Environment}-${ProjectSlug}-db-runner'
+      RetentionInDays: !If [IsProduction, 30, 7]
+
+  DbRunnerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: codebuild.amazonaws.com
+            Action: 'sts:AssumeRole'
+      Policies:
+        - PolicyName: db-runner
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Sid: ReadBundles
+                Effect: Allow
+                Action:
+                  - 's3:GetObject'
+                Resource: !Sub '${ArtifactsBucket.Arn}/db/*'
+              - Sid: ReadDbSecrets
+                Effect: Allow
+                Action:
+                  - 'secretsmanager:GetSecretValue'
+                Resource:
+                  - !Ref ExistingDbMasterSecretArn
+                  - !Ref AppDbSecret
+                  - !Ref ReportDbSecret
+                  - !Ref DeployDbSecret
+                  - !Ref DbaDbSecret
+              - Sid: WriteLogs
+                Effect: Allow
+                Action:
+                  - 'logs:CreateLogStream'
+                  - 'logs:PutLogEvents'
+                Resource: !Sub '${DbRunnerLogGroup.Arn}:*'
+              - Sid: VpcNetworkInterfaces
+                Effect: Allow
+                Action:
+                  - 'ec2:CreateNetworkInterface'
+                  - 'ec2:DescribeNetworkInterfaces'
+                  - 'ec2:DeleteNetworkInterface'
+                  - 'ec2:DescribeSubnets'
+                  - 'ec2:DescribeSecurityGroups'
+                  - 'ec2:DescribeVpcs'
+                  - 'ec2:DescribeDhcpOptions'
+                Resource: '*'
+              - Sid: VpcNetworkInterfacePermission
+                Effect: Allow
+                Action:
+                  - 'ec2:CreateNetworkInterfacePermission'
+                Resource: !Sub 'arn:${AWS::Partition}:ec2:${AWS::Region}:${AWS::AccountId}:network-interface/*'
+                Condition:
+                  StringEquals:
+                    ec2:AuthorizedService: codebuild.amazonaws.com
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '${Environment}-${ProjectSlug}-db-runner-role'
+
+  DbRunner:
+    Type: AWS::CodeBuild::Project
+    Properties:
+      Name: !Sub '${Environment}-${ProjectSlug}-db-runner'
+      Description: !Sub '${ProjectLabel} - aplica provisioning, schema, cambios, datos y validacion en Aurora compartido'
+      ServiceRole: !GetAtt DbRunnerRole.Arn
+      TimeoutInMinutes: 45
+      QueuedTimeoutInMinutes: 30
+      Artifacts:
+        Type: NO_ARTIFACTS
+      Source:
+        Type: NO_SOURCE
+        BuildSpec: |
+          version: 0.2
+          env:
+            shell: bash
+          phases:
+            install:
+              commands:
+                - dnf install -y -q postgresql16 unzip > /dev/null
+            build:
+              commands:
+                - |
+                  set -euo pipefail
+                  aws s3 cp "$BUNDLE_S3" /tmp/db.zip --quiet
+                  mkdir -p /tmp/db && unzip -q -o /tmp/db.zip -d /tmp/db && cd "/tmp/db/$ENV_DIR"
+                  field() { python3 -c 'import json,sys; print(json.loads(sys.stdin.read())[sys.argv[1]])' "$1"; }
+                  secret() { aws secretsmanager get-secret-value --secret-id "$1" --query SecretString --output text; }
+                  export PGHOST="$DB_HOST" PGPORT=5432 PGSSLMODE=require PGCONNECT_TIMEOUT=30
+                  export PGUSER="$(secret "$MASTER_SECRET_ARN" | field username)"
+                  export PGPASSWORD="$(secret "$MASTER_SECRET_ARN" | field password)"
+                  for i in $(seq 1 30); do psql -X -d postgres -c 'select 1' > /dev/null 2>&1 && break; echo "esperando base ($i)"; sleep 20; done
+                  psql -X -v ON_ERROR_STOP=1 -d postgres \
+                    -v pass_ro="$(secret "$SECRET_REPORT" | field password)" -v pass_rw="$(secret "$SECRET_APP" | field password)" \
+                    -v pass_ddl="$(secret "$SECRET_DEPLOY" | field password)" -v pass_admin="$(secret "$SECRET_DBA" | field password)" \
+                    -f aurora_postgresql_provisioning.sql
+                  psql -X -v ON_ERROR_STOP=1 -d "$DB_NAME" -f aurora_postgresql_schema.sql
+                  for f in changes_run/*.sql; do [ -e "$f" ] || continue; psql -X -v ON_ERROR_STOP=1 -d "$DB_NAME" -f "$f"; done
+                  if [ "$LOAD_DATA" = "true" ] && [ -f aurora_postgresql_data.sql ]; then
+                    psql -X -v ON_ERROR_STOP=1 -d "$DB_NAME" -f aurora_postgresql_data.sql
+                  fi
+                  psql -X -At -v ON_ERROR_STOP=1 -d "$DB_NAME" -f aurora_postgresql_validation.sql | tee /tmp/validation.txt
+                  grep -q '^TOTAL_FALTA|resumen|0$' /tmp/validation.txt || { echo 'VALIDACION FALLIDA: hay objetos FALTA'; exit 1; }
+                  echo 'BASE DE DATOS LISTA'
+      Environment:
+        Type: LINUX_CONTAINER
+        ComputeType: BUILD_GENERAL1_SMALL
+        Image: aws/codebuild/amazonlinux-x86_64-standard:5.0
+        EnvironmentVariables:
+          - Name: DB_HOST
+            Value: !Ref ExistingDbEndpoint
+          - Name: DB_NAME
+            Value: !Ref DbName
+          - Name: MASTER_SECRET_ARN
+            Value: !Ref ExistingDbMasterSecretArn
+          - Name: SECRET_APP
+            Value: !Ref AppDbSecret
+          - Name: SECRET_REPORT
+            Value: !Ref ReportDbSecret
+          - Name: SECRET_DEPLOY
+            Value: !Ref DeployDbSecret
+          - Name: SECRET_DBA
+            Value: !Ref DbaDbSecret
+          - Name: BUNDLE_S3
+            Value: definido-en-cada-ejecucion
+          - Name: ENV_DIR
+            Value: '.'
+          - Name: LOAD_DATA
+            Value: 'true'
+      VpcConfig:
+        VpcId: !Ref ExistingVpcId
+        Subnets: !Ref ExistingPrivateSubnetIds
+        SecurityGroupIds:
+          - !Ref LambdaSecurityGroup
+      LogsConfig:
+        CloudWatchLogs:
+          Status: ENABLED
+          GroupName: !Ref DbRunnerLogGroup
+      Tags:
+        - Key: Project
+          Value: !Ref ProjectLabel
+        - Key: Environment
+          Value: !Ref EnvironmentTag
+        - Key: Name
+          Value: !Sub '${Environment}-${ProjectSlug}-db-runner'
+
+  SubnetsParameter:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/network/subnets'
+      Type: StringList
+      Value: !Join [',', !Ref ExistingPrivateSubnetIds]
+      Tags:
+        Project: !Ref ProjectLabel
+        Environment: !Ref EnvironmentTag
+
+  LambdaSecurityGroupParameter:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/network/lambda-sg'
+      Type: String
+      Value: !Ref LambdaSecurityGroup
+      Tags:
+        Project: !Ref ProjectLabel
+        Environment: !Ref EnvironmentTag
+
+  DbEndpointParameter:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/db/proxy-endpoint'
+      Type: String
+      Value: !Ref ExistingDbEndpoint
+      Tags:
+        Project: !Ref ProjectLabel
+        Environment: !Ref EnvironmentTag
+
+  DbClusterParameter:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/db/cluster-id'
+      Type: String
+      Value: !Ref ExistingDbClusterId
+      Tags:
+        Project: !Ref ProjectLabel
+        Environment: !Ref EnvironmentTag
+
+  FrontendOriginParameter:
+    Type: AWS::SSM::Parameter
+    Properties:
+      Name: !Sub '/${Environment}/${ProjectSlug}/frontend/origin'
+      Type: String
+      Value: !Sub 'https://${Environment}.${WebApp.DefaultDomain}'
+      Tags:
+        Project: !Ref ProjectLabel
+        Environment: !Ref EnvironmentTag
+
+Outputs:
+  VpcId:
+    Value: !Ref ExistingVpcId
+  PrivateSubnetIds:
+    Value: !Join [',', !Ref ExistingPrivateSubnetIds]
+  LambdaSecurityGroupId:
+    Value: !Ref LambdaSecurityGroup
+  DbClusterId:
+    Value: !Ref ExistingDbClusterId
+  DbEndpoint:
+    Value: !Ref ExistingDbEndpoint
+  DbAppEndpoint:
+    Value: !Ref ExistingDbEndpoint
+  MasterSecretArn:
+    Value: !Ref ExistingDbMasterSecretArn
+  AppSecretName:
+    Value: !Sub '/${Environment}/${ProjectSlug}/db/app'
+  AmplifyAppId:
+    Value: !GetAtt WebApp.AppId
+  FrontendUrl:
+    Value: !Sub 'https://${Environment}.${WebApp.DefaultDomain}'
+  ArtifactsBucket:
+    Value: !Ref ArtifactsBucket
+  DbRunnerProject:
+    Value: !Ref DbRunner

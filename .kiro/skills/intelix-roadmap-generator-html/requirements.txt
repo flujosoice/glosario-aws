@@ -1,0 +1,7 @@
+# Dependencias fijadas del Roadmap Generator HTML - Skill INTELIX
+# Solo las que el código importa (ver generate_roadmap.py, layout.py y generate_example_excel.py).
+# Versiones fijadas según la directiva seguridad-baseline.md para evitar actualizaciones no revisadas.
+pandas==3.0.3        # Lectura del Excel
+openpyxl==3.1.5      # Motor de lectura y escritura de .xlsx
+Jinja2==3.1.6        # Plantilla HTML con autoescape
+MarkupSafe==3.0.3    # Escape de HTML (dependencia directa de Jinja2)

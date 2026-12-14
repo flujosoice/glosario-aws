@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "source": "template_base",
+  "skillsPolicy": "versioned-project-copy",
+  "cliVersion": "0.16.0",
+  "templateCommit": "eef92e08895ac03a18081c1b8db6a5c4c6c87b3e",
+  "templatesSha256": "d9de602d8590730d83bee9f4adb6391cb823f3afc78a749908708268aec34755",
+  "templatesHashScheme": 2,
+  "templateWorktreeDirty": false,
+  "templateCommitDate": "2026-12-09T13:41:50Z",
+  "engineSha256": "82c10f811fa7b904ac270ba5e914a3e9cfc3ed9ed6fd2aedb831757504a9da94",
+  "templateReleaseTag": ""
+}

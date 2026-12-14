@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "people": [
+    {
+      "id": "ana-backend",
+      "name": "Ana Perez",
+      "email": "ana.backend@example.com",
+      "roles": ["backend", "lider-tecnico"],
+      "dedication": 0.8,
+      "startDate": "2026-11-02"
+    },
+    {
+      "id": "luis-frontend",
+      "name": "Luis Gomez",
+      "email": "luis.frontend@example.com",
+      "roles": ["frontend"],
+      "dedication": 1,
+      "startDate": "2026-11-02"
+    }
+  ]
+}

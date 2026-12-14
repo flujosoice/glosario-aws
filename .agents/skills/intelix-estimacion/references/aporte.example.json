@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "contributionId": "CAMBIO-142-api-facturacion",
+  "revision": 1,
+  "source": {
+    "branch": "feature/CAMBIO-142-api-facturacion"
+  },
+  "deliverable": {
+    "id": "CAMBIO-142-API",
+    "title": "API de facturacion electronica",
+    "scope": "Crear endpoints de emision y consulta de facturas.",
+    "doneCriteria": "Endpoints documentados, probados e integrados."
+  },
+  "tasks": [
+    {
+      "id": "CAMBIO-142-T01",
+      "title": "Implementar emision de facturas",
+      "hours": 16,
+      "phase": "construccion",
+      "responsible": "ana-backend",
+      "roles": ["backend"],
+      "dependsOn": []
+    },
+    {
+      "id": "CAMBIO-142-T02",
+      "title": "Agregar pruebas de integracion",
+      "hours": 8,
+      "phase": "construccion",
+      "responsible": "ana-backend",
+      "roles": ["backend"],
+      "dependsOn": ["CAMBIO-142-T01"]
+    }
+  ],
+  "dependsOn": [],
+  "assumptions": ["El proveedor de facturacion mantiene disponible su sandbox."],
+  "exclusions": ["No incluye migracion de facturas historicas."],
+  "risks": ["Cambios en el contrato externo pueden requerir reestimacion."],
+  "confidence": "media"
+}

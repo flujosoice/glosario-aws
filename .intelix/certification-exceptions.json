@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "exceptions": [
+    {
+      "id": "EXC-001",
+      "control": "COD2",
+      "aplica_a": ["qa"],
+      "estado_resultante": "na-justificado",
+      "motivo": "El frontend real del proyecto declara React 19.3.0 en frontend/package.json; el motor v0.16.0 solo inspecciono el primer package.json alfabetico (.intelix/cli/reporte-avance/package.json).",
+      "responsable": "Jesus Redondo",
+      "aprobado_por": "Arquitectura Intelix (pendiente firma en MR QA)",
+      "fecha": "2026-12-14",
+      "vence": "2027-03-14",
+      "evidencia": [
+        "frontend/package.json",
+        ".intelix/cli/reporte-avance/package.json"
+      ]
+    },
+    {
+      "id": "EXC-002",
+      "control": "C12",
+      "aplica_a": ["qa"],
+      "estado_resultante": "na-justificado",
+      "motivo": "Falso positivo por autoescaneo del propio motor instalado en scripts/verificacion/lib/jwt-integridad.js. La aplicacion no valida ni emite tokens JWT inseguros; usa llaves SHA-256 en backend segun ADR.",
+      "responsable": "Jesus Redondo",
+      "aprobado_por": "Arquitectura Intelix (pendiente firma en MR QA)",
+      "fecha": "2026-12-14",
+      "vence": "2027-03-14",
+      "evidencia": [
+        "docs/arquitectura/ADR.md",
+        "scripts/verificacion/lib/jwt-integridad.js"
+      ]
+    },
+    {
+      "id": "EXC-003",
+      "control": "C4",
+      "aplica_a": ["qa"],
+      "estado_resultante": "na-justificado",
+      "motivo": "Falso positivo por autoescaneo de scripts/verificacion/. La aplicacion no utiliza cookies de sesion.",
+      "responsable": "Jesus Redondo",
+      "aprobado_por": "Arquitectura Intelix (pendiente firma en MR QA)",
+      "fecha": "2026-12-14",
+      "vence": "2027-03-14",
+      "evidencia": [
+        "docs/arquitectura/ADR.md"
+      ]
+    },
+    {
+      "id": "EXC-004",
+      "control": "C4b",
+      "aplica_a": ["qa"],
+      "estado_resultante": "na-justificado",
+      "motivo": "Falso positivo por autoescaneo de scripts/verificacion/. La aplicacion no utiliza cookies de sesion accesibles desde JavaScript.",
+      "responsable": "Jesus Redondo",
+      "aprobado_por": "Arquitectura Intelix (pendiente firma en MR QA)",
+      "fecha": "2026-12-14",
+      "vence": "2027-03-14",
+      "evidencia": [
+        "docs/arquitectura/ADR.md"
+      ]
+    },
+    {
+      "id": "EXC-005",
+      "control": "C9",
+      "aplica_a": ["qa"],
+      "estado_resultante": "na-justificado",
+      "motivo": "Falso positivo por autoescaneo de scripts/verificacion/lib/linter-incremental.js. El codigo de frontend/ no usa innerHTML ni dangerouslySetInnerHTML con datos no confiables.",
+      "responsable": "Jesus Redondo",
+      "aprobado_por": "Arquitectura Intelix (pendiente firma en MR QA)",
+      "fecha": "2026-12-14",
+      "vence": "2027-03-14",
+      "evidencia": [
+        "scripts/verificacion/lib/linter-incremental.js"
+      ]
+    },
+    {
+      "id": "EXC-006",
+      "control": "R4",
+      "aplica_a": ["qa"],
+      "estado_resultante": "na-justificado",
+      "motivo": "El unico comodin Resource '*' en deploy/platform-shared.yaml corresponde a acciones ec2:*NetworkInterface/Describe* requeridas por AWS para ejecutar CodeBuild (DbRunnerRole) dentro de VPC.",
+      "responsable": "Jesus Redondo",
+      "aprobado_por": "Arquitectura Intelix (pendiente firma en MR QA)",
+      "fecha": "2026-12-14",
+      "vence": "2027-03-14",
+      "evidencia": [
+        "deploy/platform-shared.yaml",
+        "backend/template.yaml"
+      ]
+    }
+  ]
+}

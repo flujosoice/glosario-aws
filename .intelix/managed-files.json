@@ -1,0 +1,2986 @@
+{
+  "schemaVersion": 1,
+  "cliVersion": "0.16.0",
+  "updatedAt": "2026-12-14T19:02:10.596Z",
+  "files": {
+    ".agents/rules/intelix-aidlc.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.agents/rules/intelix-aidlc.md",
+      "installedChecksum": "eed0f4ffc7bac03a32e5df537f5cfa07817e07fa7c66ca2aead384b4ce512ce9",
+      "templateChecksum": "eed0f4ffc7bac03a32e5df537f5cfa07817e07fa7c66ca2aead384b4ce512ce9",
+      "projectChecksum": "eed0f4ffc7bac03a32e5df537f5cfa07817e07fa7c66ca2aead384b4ce512ce9",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-arquitectura-gate/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-arquitectura-gate/SKILL.md",
+      "installedChecksum": "cdc4d7f3274a1be6c2669230560e97197d367ddcb46a2fd6430d64746e6a1aec",
+      "templateChecksum": "cdc4d7f3274a1be6c2669230560e97197d367ddcb46a2fd6430d64746e6a1aec",
+      "projectChecksum": "cdc4d7f3274a1be6c2669230560e97197d367ddcb46a2fd6430d64746e6a1aec",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-certificacion/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-certificacion/SKILL.md",
+      "installedChecksum": "92a43f35f0ec48f171535578560a960eaa68b9ae1cfb7a6e0665c39dedd15e71",
+      "templateChecksum": "92a43f35f0ec48f171535578560a960eaa68b9ae1cfb7a6e0665c39dedd15e71",
+      "projectChecksum": "92a43f35f0ec48f171535578560a960eaa68b9ae1cfb7a6e0665c39dedd15e71",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-consolidado-avance/consolidado_core.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/consolidado_core.py",
+      "installedChecksum": "e90ad5434c5295cbb0e476166ab626f56f4b9da6cc900b4d344f4b564d513537",
+      "templateChecksum": "e90ad5434c5295cbb0e476166ab626f56f4b9da6cc900b4d344f4b564d513537",
+      "projectChecksum": "e90ad5434c5295cbb0e476166ab626f56f4b9da6cc900b4d344f4b564d513537",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-consolidado-avance/generar_consolidado.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/generar_consolidado.py",
+      "installedChecksum": "5b6687c39ef212b63fccf6af8687e4d3d33d0b97564e131ca0251a45204e5373",
+      "templateChecksum": "5b6687c39ef212b63fccf6af8687e4d3d33d0b97564e131ca0251a45204e5373",
+      "projectChecksum": "5b6687c39ef212b63fccf6af8687e4d3d33d0b97564e131ca0251a45204e5373",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-consolidado-avance/mis_tareas.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/mis_tareas.py",
+      "installedChecksum": "c6c18089557b72022943ee5a66292721778004e96b7e4cf6b718b78e7cf84460",
+      "templateChecksum": "c6c18089557b72022943ee5a66292721778004e96b7e4cf6b718b78e7cf84460",
+      "projectChecksum": "c6c18089557b72022943ee5a66292721778004e96b7e4cf6b718b78e7cf84460",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-consolidado-avance/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/SKILL.md",
+      "installedChecksum": "32b1ac08e39bdb2b6998365a7f6cb52f53db6c72b5b21571f041f5bba8df70b1",
+      "templateChecksum": "32b1ac08e39bdb2b6998365a7f6cb52f53db6c72b5b21571f041f5bba8df70b1",
+      "projectChecksum": "32b1ac08e39bdb2b6998365a7f6cb52f53db6c72b5b21571f041f5bba8df70b1",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-datalake-naming/hooks/db-naming-validator.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-datalake-naming/hooks/db-naming-validator.json",
+      "installedChecksum": "44ad7bf92e2574b5106162e0dfc0706738a5ad30087ca3a501271211f59dc13a",
+      "templateChecksum": "44ad7bf92e2574b5106162e0dfc0706738a5ad30087ca3a501271211f59dc13a",
+      "projectChecksum": "44ad7bf92e2574b5106162e0dfc0706738a5ad30087ca3a501271211f59dc13a",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-datalake-naming/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-datalake-naming/SKILL.md",
+      "installedChecksum": "3066aeee2bdbca863ec24bb5189795211971dea6161ffb03737b7ef7609cff9d",
+      "templateChecksum": "3066aeee2bdbca863ec24bb5189795211971dea6161ffb03737b7ef7609cff9d",
+      "projectChecksum": "3066aeee2bdbca863ec24bb5189795211971dea6161ffb03737b7ef7609cff9d",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-datalake-naming/validar_sql.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-datalake-naming/validar_sql.py",
+      "installedChecksum": "c38ac8b543233de9f54c7a495680fd0d2525b5ce0699e36bc18c1109c2115ad1",
+      "templateChecksum": "c38ac8b543233de9f54c7a495680fd0d2525b5ce0699e36bc18c1109c2115ad1",
+      "projectChecksum": "c38ac8b543233de9f54c7a495680fd0d2525b5ce0699e36bc18c1109c2115ad1",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/.env.example": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/.env.example",
+      "installedChecksum": "c2c6e0765103ead2be2b499f9b37400fcaebd1516bbe505cec69ed1fdd8a0048",
+      "templateChecksum": "c2c6e0765103ead2be2b499f9b37400fcaebd1516bbe505cec69ed1fdd8a0048",
+      "projectChecksum": "c2c6e0765103ead2be2b499f9b37400fcaebd1516bbe505cec69ed1fdd8a0048",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/config.yaml": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/config.yaml",
+      "installedChecksum": "3aab336b8a1e30e483ca2ae12af19d8c22690929d400238f1eac421ff281a0b4",
+      "templateChecksum": "3aab336b8a1e30e483ca2ae12af19d8c22690929d400238f1eac421ff281a0b4",
+      "projectChecksum": "3aab336b8a1e30e483ca2ae12af19d8c22690929d400238f1eac421ff281a0b4",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/generate.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/generate.py",
+      "installedChecksum": "da4cccc2ed0763cd42e70d299704f5c5a3d1f66207062483ac915de76009c263",
+      "templateChecksum": "da4cccc2ed0763cd42e70d299704f5c5a3d1f66207062483ac915de76009c263",
+      "projectChecksum": "da4cccc2ed0763cd42e70d299704f5c5a3d1f66207062483ac915de76009c263",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/README.md",
+      "installedChecksum": "4c27e1df93b6e8117995ab7d45ac05ebc7c3a93943556b17b691dd8e4ae4c5df",
+      "templateChecksum": "4c27e1df93b6e8117995ab7d45ac05ebc7c3a93943556b17b691dd8e4ae4c5df",
+      "projectChecksum": "4c27e1df93b6e8117995ab7d45ac05ebc7c3a93943556b17b691dd8e4ae4c5df",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/requirements.txt",
+      "installedChecksum": "6252860334936bab5eb34f15c3b64ef43db04d39ba9ef219eb72d9872f5b2256",
+      "templateChecksum": "6252860334936bab5eb34f15c3b64ef43db04d39ba9ef219eb72d9872f5b2256",
+      "projectChecksum": "6252860334936bab5eb34f15c3b64ef43db04d39ba9ef219eb72d9872f5b2256",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/SKILL.md",
+      "installedChecksum": "22c1220bf6782800a83308b3a9ce825bfb13aafce69742d500d17b8638f1e942",
+      "templateChecksum": "22c1220bf6782800a83308b3a9ce825bfb13aafce69742d500d17b8638f1e942",
+      "projectChecksum": "22c1220bf6782800a83308b3a9ce825bfb13aafce69742d500d17b8638f1e942",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/mysql.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/mysql.sql.tpl",
+      "installedChecksum": "28ca6404c922a2ecdb014330feea24cf484eff9d61feea72c24219b863ca9cd5",
+      "templateChecksum": "28ca6404c922a2ecdb014330feea24cf484eff9d61feea72c24219b863ca9cd5",
+      "projectChecksum": "28ca6404c922a2ecdb014330feea24cf484eff9d61feea72c24219b863ca9cd5",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/mysql.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/mysql.validate.sql.tpl",
+      "installedChecksum": "31641240098f874074a60ba9984f676e1e4278840ff8640d38b8371cd71eaf46",
+      "templateChecksum": "31641240098f874074a60ba9984f676e1e4278840ff8640d38b8371cd71eaf46",
+      "projectChecksum": "31641240098f874074a60ba9984f676e1e4278840ff8640d38b8371cd71eaf46",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/oracle.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/oracle.sql.tpl",
+      "installedChecksum": "ffb06c086157eb81aeb115f9b525baa5e07aef7978106cd80a7e31e1885a7290",
+      "templateChecksum": "ffb06c086157eb81aeb115f9b525baa5e07aef7978106cd80a7e31e1885a7290",
+      "projectChecksum": "ffb06c086157eb81aeb115f9b525baa5e07aef7978106cd80a7e31e1885a7290",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/oracle.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/oracle.validate.sql.tpl",
+      "installedChecksum": "a4d185bf4677a9c6e7eb652e708abcefefa37ab75693c2edb2fa325a904b72aa",
+      "templateChecksum": "a4d185bf4677a9c6e7eb652e708abcefefa37ab75693c2edb2fa325a904b72aa",
+      "projectChecksum": "a4d185bf4677a9c6e7eb652e708abcefefa37ab75693c2edb2fa325a904b72aa",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/postgresql.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/postgresql.sql.tpl",
+      "installedChecksum": "2d154f30aa760d40a56f8a30b8813fad60702b61ec7b91ef987b6802005b4115",
+      "templateChecksum": "2d154f30aa760d40a56f8a30b8813fad60702b61ec7b91ef987b6802005b4115",
+      "projectChecksum": "2d154f30aa760d40a56f8a30b8813fad60702b61ec7b91ef987b6802005b4115",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/postgresql.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/postgresql.validate.sql.tpl",
+      "installedChecksum": "0fb9263167e0283203995dc52b6571ff9377fa7f3dc0c0384b9286b85976993c",
+      "templateChecksum": "0fb9263167e0283203995dc52b6571ff9377fa7f3dc0c0384b9286b85976993c",
+      "projectChecksum": "0fb9263167e0283203995dc52b6571ff9377fa7f3dc0c0384b9286b85976993c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/sqlserver.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/sqlserver.sql.tpl",
+      "installedChecksum": "85f5103ec23afe0ef0912adbd79346013d8b7a50f688fb798cb8f87bb7b3494d",
+      "templateChecksum": "85f5103ec23afe0ef0912adbd79346013d8b7a50f688fb798cb8f87bb7b3494d",
+      "projectChecksum": "85f5103ec23afe0ef0912adbd79346013d8b7a50f688fb798cb8f87bb7b3494d",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/templates/sqlserver.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/sqlserver.validate.sql.tpl",
+      "installedChecksum": "067c8916813030a3a6356f9bed2103e5aa31e1c6d0e04c385a11cca8a75954cd",
+      "templateChecksum": "067c8916813030a3a6356f9bed2103e5aa31e1c6d0e04c385a11cca8a75954cd",
+      "projectChecksum": "067c8916813030a3a6356f9bed2103e5aa31e1c6d0e04c385a11cca8a75954cd",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-db-provisioning/validate.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/validate.py",
+      "installedChecksum": "4875b151511a39f8c26130d03f5e2956d4ae30ac3123fed878059424359e300b",
+      "templateChecksum": "4875b151511a39f8c26130d03f5e2956d4ae30ac3123fed878059424359e300b",
+      "projectChecksum": "4875b151511a39f8c26130d03f5e2956d4ae30ac3123fed878059424359e300b",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-devops-diagnostico/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-devops-diagnostico/SKILL.md",
+      "installedChecksum": "9e58bb53b5da8d8bed49f5b492df209fb9c310d62fb61ea38dedf6cc41329dbe",
+      "templateChecksum": "9e58bb53b5da8d8bed49f5b492df209fb9c310d62fb61ea38dedf6cc41329dbe",
+      "projectChecksum": "9e58bb53b5da8d8bed49f5b492df209fb9c310d62fb61ea38dedf6cc41329dbe",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/references/aporte-estimacion.schema.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/aporte-estimacion.schema.json",
+      "installedChecksum": "84f5c075594f784652d0b189750a233a6db17a257c3eddc8c83cc146ad3d305b",
+      "templateChecksum": "84f5c075594f784652d0b189750a233a6db17a257c3eddc8c83cc146ad3d305b",
+      "projectChecksum": "84f5c075594f784652d0b189750a233a6db17a257c3eddc8c83cc146ad3d305b",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/references/aporte.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/aporte.example.json",
+      "installedChecksum": "5953eabbbba084bddce9d732c1b2730684e16252c305503ce74b3a4c13313651",
+      "templateChecksum": "5953eabbbba084bddce9d732c1b2730684e16252c305503ce74b3a4c13313651",
+      "projectChecksum": "5953eabbbba084bddce9d732c1b2730684e16252c305503ce74b3a4c13313651",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/references/estimacion-fases.multirrama.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/estimacion-fases.multirrama.example.json",
+      "installedChecksum": "a48e108c7db918bbf63e11c359797d4496a3ee1c02b3a8f8d726c321ca83bc09",
+      "templateChecksum": "a48e108c7db918bbf63e11c359797d4496a3ee1c02b3a8f8d726c321ca83bc09",
+      "projectChecksum": "a48e108c7db918bbf63e11c359797d4496a3ee1c02b3a8f8d726c321ca83bc09",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/references/plantilla-aporte-equipos.xlsx": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/plantilla-aporte-equipos.xlsx",
+      "installedChecksum": "ec4ce1cab84b931ed2990ab6e065275566a31383d63bcf18dbc12b40d806c1ff",
+      "templateChecksum": "ec4ce1cab84b931ed2990ab6e065275566a31383d63bcf18dbc12b40d806c1ff",
+      "projectChecksum": "ec4ce1cab84b931ed2990ab6e065275566a31383d63bcf18dbc12b40d806c1ff",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/references/project-config.multirrama.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/project-config.multirrama.example.json",
+      "installedChecksum": "6be0ca8c5a6d9d8aacc3fafe899feaac9a8bb2f8190a2a1a63379e38d8b60694",
+      "templateChecksum": "6be0ca8c5a6d9d8aacc3fafe899feaac9a8bb2f8190a2a1a63379e38d8b60694",
+      "projectChecksum": "6be0ca8c5a6d9d8aacc3fafe899feaac9a8bb2f8190a2a1a63379e38d8b60694",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/references/roster.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/roster.example.json",
+      "installedChecksum": "315291c61bca53a50c38744cff1ac868b2ea26b99436c45a59cb6461dd9d5112",
+      "templateChecksum": "315291c61bca53a50c38744cff1ac868b2ea26b99436c45a59cb6461dd9d5112",
+      "projectChecksum": "315291c61bca53a50c38744cff1ac868b2ea26b99436c45a59cb6461dd9d5112",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/requirements.txt",
+      "installedChecksum": "886ea41f2c62469338cff8ffe090e2110346d90ef75f906bfb3b39da012ff32c",
+      "templateChecksum": "886ea41f2c62469338cff8ffe090e2110346d90ef75f906bfb3b39da012ff32c",
+      "projectChecksum": "886ea41f2c62469338cff8ffe090e2110346d90ef75f906bfb3b39da012ff32c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/corrector_ortografico.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/corrector_ortografico.py",
+      "installedChecksum": "e63e93b7cf5ed676da0c8a2655dcc8fc431172f87f21fb70d55e04c264db6d9c",
+      "templateChecksum": "e63e93b7cf5ed676da0c8a2655dcc8fc431172f87f21fb70d55e04c264db6d9c",
+      "projectChecksum": "e63e93b7cf5ed676da0c8a2655dcc8fc431172f87f21fb70d55e04c264db6d9c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/crear_plantilla_aporte.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/crear_plantilla_aporte.py",
+      "installedChecksum": "5c3ee5dd574e639ec04c747b366de3f685524df91b215479ebf768954c9b86b7",
+      "templateChecksum": "5c3ee5dd574e639ec04c747b366de3f685524df91b215479ebf768954c9b86b7",
+      "projectChecksum": "5c3ee5dd574e639ec04c747b366de3f685524df91b215479ebf768954c9b86b7",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/estimacion-fases.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/estimacion-fases.example.json",
+      "installedChecksum": "3fbdb99b5b52cf697f470644b6f7f095084f1ccf0a87ba72f2f06538cfaf26f3",
+      "templateChecksum": "3fbdb99b5b52cf697f470644b6f7f095084f1ccf0a87ba72f2f06538cfaf26f3",
+      "projectChecksum": "3fbdb99b5b52cf697f470644b6f7f095084f1ccf0a87ba72f2f06538cfaf26f3",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/generate_estimacion_v3.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/generate_estimacion_v3.py",
+      "installedChecksum": "1e99347ea64334ee7b3691774efb7e4af9aa64aea4bb6b2805ba2af475bf4853",
+      "templateChecksum": "1e99347ea64334ee7b3691774efb7e4af9aa64aea4bb6b2805ba2af475bf4853",
+      "projectChecksum": "1e99347ea64334ee7b3691774efb7e4af9aa64aea4bb6b2805ba2af475bf4853",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/importar_aporte_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/importar_aporte_excel.py",
+      "installedChecksum": "48232eb55e29a579f9ce3b182140816bdbe7bb7ccb615c9ac2973b2dc3b48be6",
+      "templateChecksum": "48232eb55e29a579f9ce3b182140816bdbe7bb7ccb615c9ac2973b2dc3b48be6",
+      "projectChecksum": "48232eb55e29a579f9ce3b182140816bdbe7bb7ccb615c9ac2973b2dc3b48be6",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/project-config.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/project-config.example.json",
+      "installedChecksum": "d8cd60b18be864b0321625a69ecfc0ef7844875e0ef60094c62c74f79ee6c6cb",
+      "templateChecksum": "d8cd60b18be864b0321625a69ecfc0ef7844875e0ef60094c62c74f79ee6c6cb",
+      "projectChecksum": "d8cd60b18be864b0321625a69ecfc0ef7844875e0ef60094c62c74f79ee6c6cb",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/README.md",
+      "installedChecksum": "608aa175b2e093c8fbde7fbaebac4f81b4f0c746d156abd59a9947aa4c38b2d1",
+      "templateChecksum": "608aa175b2e093c8fbde7fbaebac4f81b4f0c746d156abd59a9947aa4c38b2d1",
+      "projectChecksum": "608aa175b2e093c8fbde7fbaebac4f81b4f0c746d156abd59a9947aa4c38b2d1",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/test_corrector_ortografico.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/test_corrector_ortografico.py",
+      "installedChecksum": "932d96bdf5a3f4338a7519a28bff9fdd35f1412f407221c4e7c5a7d2ca584024",
+      "templateChecksum": "932d96bdf5a3f4338a7519a28bff9fdd35f1412f407221c4e7c5a7d2ca584024",
+      "projectChecksum": "932d96bdf5a3f4338a7519a28bff9fdd35f1412f407221c4e7c5a7d2ca584024",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/test_generate_estimacion_v3.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/test_generate_estimacion_v3.py",
+      "installedChecksum": "6deece10da88bfb44f97d048d833b7ca04104842fe05d598be5e1fcd9ce5b6bb",
+      "templateChecksum": "6deece10da88bfb44f97d048d833b7ca04104842fe05d598be5e1fcd9ce5b6bb",
+      "projectChecksum": "6deece10da88bfb44f97d048d833b7ca04104842fe05d598be5e1fcd9ce5b6bb",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/scripts/test_importar_aporte_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/test_importar_aporte_excel.py",
+      "installedChecksum": "d820fa03112ddc710c1b481873ec16277ed6eba708c572fadf70675b8c5ea4ce",
+      "templateChecksum": "d820fa03112ddc710c1b481873ec16277ed6eba708c572fadf70675b8c5ea4ce",
+      "projectChecksum": "d820fa03112ddc710c1b481873ec16277ed6eba708c572fadf70675b8c5ea4ce",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-estimacion/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/SKILL.md",
+      "installedChecksum": "846ea65793f0bc6d0c043de42c2e6972ef82deb2b4f5b440556d9d122471ce26",
+      "templateChecksum": "846ea65793f0bc6d0c043de42c2e6972ef82deb2b4f5b440556d9d122471ce26",
+      "projectChecksum": "846ea65793f0bc6d0c043de42c2e6972ef82deb2b4f5b440556d9d122471ce26",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-ficha-de-solicitud/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-ficha-de-solicitud/SKILL.md",
+      "installedChecksum": "375318802be23105d12ff53edaf2eea28a085dbf40745fd132442269432078dd",
+      "templateChecksum": "375318802be23105d12ff53edaf2eea28a085dbf40745fd132442269432078dd",
+      "projectChecksum": "375318802be23105d12ff53edaf2eea28a085dbf40745fd132442269432078dd",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-file-to-markdown/file-to-markdown.bat": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-file-to-markdown/file-to-markdown.bat",
+      "installedChecksum": "5d87b01527b08924700ac5852a362053956cf58d3e9b0537102cc7ecc868f8fd",
+      "templateChecksum": "5d87b01527b08924700ac5852a362053956cf58d3e9b0537102cc7ecc868f8fd",
+      "projectChecksum": "5d87b01527b08924700ac5852a362053956cf58d3e9b0537102cc7ecc868f8fd",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-file-to-markdown/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-file-to-markdown/SKILL.md",
+      "installedChecksum": "91a8355e18d64fada0a65598ecc254621d3fbd4f1cfd41a1a5415c70568cef53",
+      "templateChecksum": "91a8355e18d64fada0a65598ecc254621d3fbd4f1cfd41a1a5415c70568cef53",
+      "projectChecksum": "91a8355e18d64fada0a65598ecc254621d3fbd4f1cfd41a1a5415c70568cef53",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/componentes.css": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/componentes.css",
+      "installedChecksum": "44f9fa7b87b751951a49c7324b977ed3b744b9959599ed80cedaf15d6688b843",
+      "templateChecksum": "44f9fa7b87b751951a49c7324b977ed3b744b9959599ed80cedaf15d6688b843",
+      "projectChecksum": "44f9fa7b87b751951a49c7324b977ed3b744b9959599ed80cedaf15d6688b843",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/beval/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/beval/isotipo.svg",
+      "installedChecksum": "e642d3de22d16e46b5667422085bb9dddddf5ccf0857a6ea9cfd926e7b12dee5",
+      "templateChecksum": "e642d3de22d16e46b5667422085bb9dddddf5ccf0857a6ea9cfd926e7b12dee5",
+      "projectChecksum": "e642d3de22d16e46b5667422085bb9dddddf5ccf0857a6ea9cfd926e7b12dee5",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/beval/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/beval/logo.svg",
+      "installedChecksum": "41451b8b8ad2cbeb07c63684ece6831dc4bc1443e935835b34a7eadc664332b9",
+      "templateChecksum": "41451b8b8ad2cbeb07c63684ece6831dc4bc1443e935835b34a7eadc664332b9",
+      "projectChecksum": "41451b8b8ad2cbeb07c63684ece6831dc4bc1443e935835b34a7eadc664332b9",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/isotipo.svg",
+      "installedChecksum": "64e218aecf7b05f28dda8341be6ee5588c501ecf37a2ac9e61e30963d18f2530",
+      "templateChecksum": "64e218aecf7b05f28dda8341be6ee5588c501ecf37a2ac9e61e30963d18f2530",
+      "projectChecksum": "64e218aecf7b05f28dda8341be6ee5588c501ecf37a2ac9e61e30963d18f2530",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/logo.svg",
+      "installedChecksum": "0163d953207d7e30a4c7601de3ecb4f2094868e5a09b38838f34856d78ae242b",
+      "templateChecksum": "0163d953207d7e30a4c7601de3ecb4f2094868e5a09b38838f34856d78ae242b",
+      "projectChecksum": "0163d953207d7e30a4c7601de3ecb4f2094868e5a09b38838f34856d78ae242b",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/febeca/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/febeca/isotipo.svg",
+      "installedChecksum": "24b95e1aab6cc08c421261cbfb7ef554adfb7cd20a062e564639c343aa7f23fc",
+      "templateChecksum": "24b95e1aab6cc08c421261cbfb7ef554adfb7cd20a062e564639c343aa7f23fc",
+      "projectChecksum": "24b95e1aab6cc08c421261cbfb7ef554adfb7cd20a062e564639c343aa7f23fc",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/febeca/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/febeca/logo.svg",
+      "installedChecksum": "6d872cddde32b858318bc4ae76db0024a5731a536b078a5d1f4b4983f194f1b7",
+      "templateChecksum": "6d872cddde32b858318bc4ae76db0024a5731a536b078a5d1f4b4983f194f1b7",
+      "projectChecksum": "6d872cddde32b858318bc4ae76db0024a5731a536b078a5d1f4b4983f194f1b7",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/mayoreo/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/mayoreo/logo.svg",
+      "installedChecksum": "d41adb45d55c06d1db16cb17abef1a8d2d5f43f69ef42c87aa56c4f56822da16",
+      "templateChecksum": "d41adb45d55c06d1db16cb17abef1a8d2d5f43f69ef42c87aa56c4f56822da16",
+      "projectChecksum": "d41adb45d55c06d1db16cb17abef1a8d2d5f43f69ef42c87aa56c4f56822da16",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/isotipo.svg",
+      "installedChecksum": "67b2a342c8a69b517aca7d37f0105d9e9f9312fd1831cb92b69fedf71e1d7a3b",
+      "templateChecksum": "67b2a342c8a69b517aca7d37f0105d9e9f9312fd1831cb92b69fedf71e1d7a3b",
+      "projectChecksum": "67b2a342c8a69b517aca7d37f0105d9e9f9312fd1831cb92b69fedf71e1d7a3b",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/logo.svg",
+      "installedChecksum": "d7073a7b66fcfa76c191fe5278beb41738a8d3100802d4830f84270ee9829278",
+      "templateChecksum": "d7073a7b66fcfa76c191fe5278beb41738a8d3100802d4830f84270ee9829278",
+      "projectChecksum": "d7073a7b66fcfa76c191fe5278beb41738a8d3100802d4830f84270ee9829278",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/prisma/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/prisma/isotipo.svg",
+      "installedChecksum": "8d9351d9e4c3fea8706effc7e127ab247e524eaf5cc0a8d37aae82e15150c0d3",
+      "templateChecksum": "8d9351d9e4c3fea8706effc7e127ab247e524eaf5cc0a8d37aae82e15150c0d3",
+      "projectChecksum": "8d9351d9e4c3fea8706effc7e127ab247e524eaf5cc0a8d37aae82e15150c0d3",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/prisma/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/prisma/logo.svg",
+      "installedChecksum": "00ea9dad21ebc2f1c6d5ab74e635d9585da528fccb83c914bd33831ce0c54d11",
+      "templateChecksum": "00ea9dad21ebc2f1c6d5ab74e635d9585da528fccb83c914bd33831ce0c54d11",
+      "projectChecksum": "00ea9dad21ebc2f1c6d5ab74e635d9585da528fccb83c914bd33831ce0c54d11",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/isotipo.svg",
+      "installedChecksum": "04ee0207b604d46f975f1e46afa120c603a0396caf349f957f00e15dc0c74e92",
+      "templateChecksum": "04ee0207b604d46f975f1e46afa120c603a0396caf349f957f00e15dc0c74e92",
+      "projectChecksum": "04ee0207b604d46f975f1e46afa120c603a0396caf349f957f00e15dc0c74e92",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/logo.svg",
+      "installedChecksum": "8ee9aaf72fd1e0451a91288d1b260e9c236cad7fd6a51e83651afa33a5bb44e5",
+      "templateChecksum": "8ee9aaf72fd1e0451a91288d1b260e9c236cad7fd6a51e83651afa33a5bb44e5",
+      "projectChecksum": "8ee9aaf72fd1e0451a91288d1b260e9c236cad7fd6a51e83651afa33a5bb44e5",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/plantilla.html": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/plantilla.html",
+      "installedChecksum": "b2c23fcc69132bc06f1b20b5bfe60fa9bfe599695db0b108384aadde1b91500e",
+      "templateChecksum": "b2c23fcc69132bc06f1b20b5bfe60fa9bfe599695db0b108384aadde1b91500e",
+      "projectChecksum": "b2c23fcc69132bc06f1b20b5bfe60fa9bfe599695db0b108384aadde1b91500e",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/tokens.css": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/tokens.css",
+      "installedChecksum": "868b8c16ccec5a8e00d64dc9fbe7ea078933960b77541f44ee7d18e42e29fb4a",
+      "templateChecksum": "868b8c16ccec5a8e00d64dc9fbe7ea078933960b77541f44ee7d18e42e29fb4a",
+      "projectChecksum": "868b8c16ccec5a8e00d64dc9fbe7ea078933960b77541f44ee7d18e42e29fb4a",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/assets/tokens.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/tokens.json",
+      "installedChecksum": "5eaefefe655ce3b8f61c58d6f2cb28421b7961d3b6f4a65a1a366a4ae98176d1",
+      "templateChecksum": "5eaefefe655ce3b8f61c58d6f2cb28421b7961d3b6f4a65a1a366a4ae98176d1",
+      "projectChecksum": "5eaefefe655ce3b8f61c58d6f2cb28421b7961d3b6f4a65a1a366a4ae98176d1",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/references/reglas-identidad-visual.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/references/reglas-identidad-visual.md",
+      "installedChecksum": "33ecefb5c4023a949f1147876a026e806e6dc60d11e5e84c713ff50bff6c7331",
+      "templateChecksum": "33ecefb5c4023a949f1147876a026e806e6dc60d11e5e84c713ff50bff6c7331",
+      "projectChecksum": "33ecefb5c4023a949f1147876a026e806e6dc60d11e5e84c713ff50bff6c7331",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-frontend-mayoreo/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/SKILL.md",
+      "installedChecksum": "31e1419b4991795b00249e2532ef463b66e754b28f9da86a9ad6414b169d111c",
+      "templateChecksum": "31e1419b4991795b00249e2532ef463b66e754b28f9da86a9ad6414b169d111c",
+      "projectChecksum": "31e1419b4991795b00249e2532ef463b66e754b28f9da86a9ad6414b169d111c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-git-flow/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-git-flow/SKILL.md",
+      "installedChecksum": "35c6c30ab65f5343cf31cec83e5302f895ce70ed6401f5dd2c5a7d5da6c380ab",
+      "templateChecksum": "35c6c30ab65f5343cf31cec83e5302f895ce70ed6401f5dd2c5a7d5da6c380ab",
+      "projectChecksum": "35c6c30ab65f5343cf31cec83e5302f895ce70ed6401f5dd2c5a7d5da6c380ab",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-inception-iterations/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-inception-iterations/SKILL.md",
+      "installedChecksum": "7431200baf65fc121e184d25935bc890e3ad0077cbe155c5778a969146f9b051",
+      "templateChecksum": "7431200baf65fc121e184d25935bc890e3ad0077cbe155c5778a969146f9b051",
+      "projectChecksum": "7431200baf65fc121e184d25935bc890e3ad0077cbe155c5778a969146f9b051",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-mobile-kmp/references/criterios-mobile-kmp.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/references/criterios-mobile-kmp.md",
+      "installedChecksum": "2ccc613d72e93005785a475f1664a7939da04eaa19f544ebfb8a8e5f15782412",
+      "templateChecksum": "2ccc613d72e93005785a475f1664a7939da04eaa19f544ebfb8a8e5f15782412",
+      "projectChecksum": "2ccc613d72e93005785a475f1664a7939da04eaa19f544ebfb8a8e5f15782412",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-mobile-kmp/references/estandar-afv-mayoreo.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/references/estandar-afv-mayoreo.md",
+      "installedChecksum": "927228fc8448bd82b2676794797c776dfcf4b55eaf6e577216e65b950755b252",
+      "templateChecksum": "927228fc8448bd82b2676794797c776dfcf4b55eaf6e577216e65b950755b252",
+      "projectChecksum": "927228fc8448bd82b2676794797c776dfcf4b55eaf6e577216e65b950755b252",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-mobile-kmp/references/estandar-arquitectura-kmp.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/references/estandar-arquitectura-kmp.md",
+      "installedChecksum": "b6c5af9c3e8190da794fa25cc3415bad0a52aa1db39bb70a89d5c3469189df08",
+      "templateChecksum": "b6c5af9c3e8190da794fa25cc3415bad0a52aa1db39bb70a89d5c3469189df08",
+      "projectChecksum": "b6c5af9c3e8190da794fa25cc3415bad0a52aa1db39bb70a89d5c3469189df08",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-mobile-kmp/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/SKILL.md",
+      "installedChecksum": "a780b3460669263e473915df718c4784cd8725f3e66b8bf1013a230aec41e6fc",
+      "templateChecksum": "a780b3460669263e473915df718c4784cd8725f3e66b8bf1013a230aec41e6fc",
+      "projectChecksum": "a780b3460669263e473915df718c4784cd8725f3e66b8bf1013a230aec41e6fc",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-objetivos-y-plan-trabajo/references/plantilla-plan-trabajo.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-objetivos-y-plan-trabajo/references/plantilla-plan-trabajo.md",
+      "installedChecksum": "4f8a85b756cb9f5d37dfd3ffcf6b7c64846cc12916b53800209d70105930c67d",
+      "templateChecksum": "4f8a85b756cb9f5d37dfd3ffcf6b7c64846cc12916b53800209d70105930c67d",
+      "projectChecksum": "4f8a85b756cb9f5d37dfd3ffcf6b7c64846cc12916b53800209d70105930c67d",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-objetivos-y-plan-trabajo/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-objetivos-y-plan-trabajo/SKILL.md",
+      "installedChecksum": "dbeb7daedea4cef196e5a8625f793d6b2706d9735e25c2e01f7ca89a0491d614",
+      "templateChecksum": "dbeb7daedea4cef196e5a8625f793d6b2706d9735e25c2e01f7ca89a0491d614",
+      "projectChecksum": "dbeb7daedea4cef196e5a8625f793d6b2706d9735e25c2e01f7ca89a0491d614",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-observador-tareas/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-observador-tareas/SKILL.md",
+      "installedChecksum": "fa601b65678d8a673e5c93d88fd51c05be8022b2427874cecaef3392641c0648",
+      "templateChecksum": "fa601b65678d8a673e5c93d88fd51c05be8022b2427874cecaef3392641c0648",
+      "projectChecksum": "fa601b65678d8a673e5c93d88fd51c05be8022b2427874cecaef3392641c0648",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-project-docs-html/example_config.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/example_config.json",
+      "installedChecksum": "8f64e0ef76644ef235659a9ed708c314781ded94829daf9086e896fd3a678c24",
+      "templateChecksum": "8f64e0ef76644ef235659a9ed708c314781ded94829daf9086e896fd3a678c24",
+      "projectChecksum": "8f64e0ef76644ef235659a9ed708c314781ded94829daf9086e896fd3a678c24",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-project-docs-html/generate_docs_html.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/generate_docs_html.py",
+      "installedChecksum": "b8142b84272bd905a1ba1a2d080eb43011cd87e5670da90b6706be173c98636f",
+      "templateChecksum": "b8142b84272bd905a1ba1a2d080eb43011cd87e5670da90b6706be173c98636f",
+      "projectChecksum": "b8142b84272bd905a1ba1a2d080eb43011cd87e5670da90b6706be173c98636f",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-project-docs-html/generate_requirements_matrix_html.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/generate_requirements_matrix_html.py",
+      "installedChecksum": "18b15ba12145d14441b3b308124daf2ee341e6247789b8f861d8ca7be7537dd8",
+      "templateChecksum": "18b15ba12145d14441b3b308124daf2ee341e6247789b8f861d8ca7be7537dd8",
+      "projectChecksum": "18b15ba12145d14441b3b308124daf2ee341e6247789b8f861d8ca7be7537dd8",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-project-docs-html/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/requirements.txt",
+      "installedChecksum": "26c346f5c912dc5eb86e6925a04b67aa06b1a77ca4d1a832f025fe0d22dcbc9c",
+      "templateChecksum": "26c346f5c912dc5eb86e6925a04b67aa06b1a77ca4d1a832f025fe0d22dcbc9c",
+      "projectChecksum": "26c346f5c912dc5eb86e6925a04b67aa06b1a77ca4d1a832f025fe0d22dcbc9c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-project-docs-html/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/SKILL.md",
+      "installedChecksum": "0c5908b994e26d1e5ecce07815fb83796c4792e09ed473ac45f7ea0bc26df1e3",
+      "templateChecksum": "0c5908b994e26d1e5ecce07815fb83796c4792e09ed473ac45f7ea0bc26df1e3",
+      "projectChecksum": "0c5908b994e26d1e5ecce07815fb83796c4792e09ed473ac45f7ea0bc26df1e3",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-prueba-funcionamiento/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-prueba-funcionamiento/SKILL.md",
+      "installedChecksum": "e97bd4d1be3db73b84f4d075764c7f5c5a8d8895c6d3bdd95938d2e8acceeb9d",
+      "templateChecksum": "e97bd4d1be3db73b84f4d075764c7f5c5a8d8895c6d3bdd95938d2e8acceeb9d",
+      "projectChecksum": "e97bd4d1be3db73b84f4d075764c7f5c5a8d8895c6d3bdd95938d2e8acceeb9d",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-qa-gate/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-qa-gate/SKILL.md",
+      "installedChecksum": "f352a367e242fed09833b90b823e418491a90fc8ecc89b81f81d92e523a3172b",
+      "templateChecksum": "f352a367e242fed09833b90b823e418491a90fc8ecc89b81f81d92e523a3172b",
+      "projectChecksum": "f352a367e242fed09833b90b823e418491a90fc8ecc89b81f81d92e523a3172b",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-excel/assets/logointelix-sin-fondo.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/assets/logointelix-sin-fondo.png",
+      "installedChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "templateChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "projectChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-excel/example_input.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/example_input.json",
+      "installedChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "templateChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "projectChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-excel/generate_requirements_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/generate_requirements_excel.py",
+      "installedChecksum": "1f784ed66167b3d83f54cde5802b55e62f63ef776aefa4d7a5073b5c1e9d4f42",
+      "templateChecksum": "1f784ed66167b3d83f54cde5802b55e62f63ef776aefa4d7a5073b5c1e9d4f42",
+      "projectChecksum": "1f784ed66167b3d83f54cde5802b55e62f63ef776aefa4d7a5073b5c1e9d4f42",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-excel/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/README.md",
+      "installedChecksum": "5731cabe6048fc434c543416e7b6d3e13493427b7ce89ebe028c732a06449dce",
+      "templateChecksum": "5731cabe6048fc434c543416e7b6d3e13493427b7ce89ebe028c732a06449dce",
+      "projectChecksum": "5731cabe6048fc434c543416e7b6d3e13493427b7ce89ebe028c732a06449dce",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-excel/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/requirements.txt",
+      "installedChecksum": "ae999682b2f7352207717c5d54c7090061f43f56fddba3fe070ecc1b86d105f6",
+      "templateChecksum": "ae999682b2f7352207717c5d54c7090061f43f56fddba3fe070ecc1b86d105f6",
+      "projectChecksum": "ae999682b2f7352207717c5d54c7090061f43f56fddba3fe070ecc1b86d105f6",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-excel/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/SKILL.md",
+      "installedChecksum": "616678a2d65f83f68021a9eae5b6ae89d14810b3cedb2babb89ca3cbbf51fa5a",
+      "templateChecksum": "616678a2d65f83f68021a9eae5b6ae89d14810b3cedb2babb89ca3cbbf51fa5a",
+      "projectChecksum": "616678a2d65f83f68021a9eae5b6ae89d14810b3cedb2babb89ca3cbbf51fa5a",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-pdf/assets/logointelix-sin-fondo.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/assets/logointelix-sin-fondo.png",
+      "installedChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "templateChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "projectChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-pdf/example_input.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/example_input.json",
+      "installedChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "templateChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "projectChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-pdf/generate_requirements_pdf.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/generate_requirements_pdf.py",
+      "installedChecksum": "99780c8899195b21dea583f9cac09708ed8f963ce2ee7195a5b07e274b415d9a",
+      "templateChecksum": "99780c8899195b21dea583f9cac09708ed8f963ce2ee7195a5b07e274b415d9a",
+      "projectChecksum": "99780c8899195b21dea583f9cac09708ed8f963ce2ee7195a5b07e274b415d9a",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-pdf/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/README.md",
+      "installedChecksum": "6e6c5e60678e8cbb741e3169a99acbfbab8c3075deaa9d38f4c86e2e7c4e5c13",
+      "templateChecksum": "6e6c5e60678e8cbb741e3169a99acbfbab8c3075deaa9d38f4c86e2e7c4e5c13",
+      "projectChecksum": "6e6c5e60678e8cbb741e3169a99acbfbab8c3075deaa9d38f4c86e2e7c4e5c13",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-pdf/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/requirements.txt",
+      "installedChecksum": "b2458912fe7373043bc31bfbbe2d44af24ba2d41a46023933735c852d5beab8f",
+      "templateChecksum": "b2458912fe7373043bc31bfbbe2d44af24ba2d41a46023933735c852d5beab8f",
+      "projectChecksum": "b2458912fe7373043bc31bfbbe2d44af24ba2d41a46023933735c852d5beab8f",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-requirements-matrix-pdf/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/SKILL.md",
+      "installedChecksum": "b27acd7540ec981df6386adf17e6a95e812e5357946d288802ded6067138abcc",
+      "templateChecksum": "b27acd7540ec981df6386adf17e6a95e812e5357946d288802ded6067138abcc",
+      "projectChecksum": "b27acd7540ec981df6386adf17e6a95e812e5357946d288802ded6067138abcc",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/assets/logo-intelix.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/assets/logo-intelix.svg",
+      "installedChecksum": "b056e56a4b5b288f86cb4f1909bb7e101956218f523af946365deacb4b1fe51c",
+      "templateChecksum": "b056e56a4b5b288f86cb4f1909bb7e101956218f523af946365deacb4b1fe51c",
+      "projectChecksum": "b056e56a4b5b288f86cb4f1909bb7e101956218f523af946365deacb4b1fe51c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/assets/logointelix-sin-fondo.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/assets/logointelix-sin-fondo.png",
+      "installedChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "templateChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "projectChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/assets/roadmap-template.html": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/assets/roadmap-template.html",
+      "installedChecksum": "6de5a35a85defc8efa188c371bde01a176de2fc4171c737671fcbfa7e128fc34",
+      "templateChecksum": "6de5a35a85defc8efa188c371bde01a176de2fc4171c737671fcbfa7e128fc34",
+      "projectChecksum": "6de5a35a85defc8efa188c371bde01a176de2fc4171c737671fcbfa7e128fc34",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/config.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/config.example.json",
+      "installedChecksum": "d1a22240ca56920a49428ae7aa26b9b66187e504b3e67b6bab6867a088a72691",
+      "templateChecksum": "d1a22240ca56920a49428ae7aa26b9b66187e504b3e67b6bab6867a088a72691",
+      "projectChecksum": "d1a22240ca56920a49428ae7aa26b9b66187e504b3e67b6bab6867a088a72691",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/config.roadmap.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/config.roadmap.json",
+      "installedChecksum": "1c1550e2daba8bfa2699c927210c734a709e2fdbdbab8c2dcf5f9dbc93da5cd2",
+      "templateChecksum": "1c1550e2daba8bfa2699c927210c734a709e2fdbdbab8c2dcf5f9dbc93da5cd2",
+      "projectChecksum": "1c1550e2daba8bfa2699c927210c734a709e2fdbdbab8c2dcf5f9dbc93da5cd2",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/generate_example_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/generate_example_excel.py",
+      "installedChecksum": "ec21efe4261fc1127b8202be07bfc1c786f384a50d0134e7cdc43444e9fe4b62",
+      "templateChecksum": "ec21efe4261fc1127b8202be07bfc1c786f384a50d0134e7cdc43444e9fe4b62",
+      "projectChecksum": "ec21efe4261fc1127b8202be07bfc1c786f384a50d0134e7cdc43444e9fe4b62",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/generate_roadmap.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/generate_roadmap.py",
+      "installedChecksum": "00b0a066a454588b4c0a4325690428d83a726409d763bc35e33823b95b986125",
+      "templateChecksum": "00b0a066a454588b4c0a4325690428d83a726409d763bc35e33823b95b986125",
+      "projectChecksum": "00b0a066a454588b4c0a4325690428d83a726409d763bc35e33823b95b986125",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/input.example.xlsx": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/input.example.xlsx",
+      "installedChecksum": "302d94fdb416472a8e0b2e21d43aa7c313e66e6f1981332e8e0644f7f623ede1",
+      "templateChecksum": "302d94fdb416472a8e0b2e21d43aa7c313e66e6f1981332e8e0644f7f623ede1",
+      "projectChecksum": "302d94fdb416472a8e0b2e21d43aa7c313e66e6f1981332e8e0644f7f623ede1",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/layout.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/layout.py",
+      "installedChecksum": "c8dd0818229af0b1f43ce4a9ecab02ff1f3e6a238e0f01cddb26d200cc6705ae",
+      "templateChecksum": "c8dd0818229af0b1f43ce4a9ecab02ff1f3e6a238e0f01cddb26d200cc6705ae",
+      "projectChecksum": "c8dd0818229af0b1f43ce4a9ecab02ff1f3e6a238e0f01cddb26d200cc6705ae",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/README.md",
+      "installedChecksum": "07c04cf5c933d4128406586260b8ee62031900f155d4d5b0f6aeb05b7a42f39c",
+      "templateChecksum": "07c04cf5c933d4128406586260b8ee62031900f155d4d5b0f6aeb05b7a42f39c",
+      "projectChecksum": "07c04cf5c933d4128406586260b8ee62031900f155d4d5b0f6aeb05b7a42f39c",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/requirements.txt",
+      "installedChecksum": "93332e0cffc5e28758110b7e7cb891dccd21b59b7db188c1a9fd36d5604beeb9",
+      "templateChecksum": "93332e0cffc5e28758110b7e7cb891dccd21b59b7db188c1a9fd36d5604beeb9",
+      "projectChecksum": "93332e0cffc5e28758110b7e7cb891dccd21b59b7db188c1a9fd36d5604beeb9",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-roadmap-generator-html/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/SKILL.md",
+      "installedChecksum": "b2a7eb1aa5d929631f3f728de551442e55fa56d1ee35f7d0ad4da7961877ab42",
+      "templateChecksum": "b2a7eb1aa5d929631f3f728de551442e55fa56d1ee35f7d0ad4da7961877ab42",
+      "projectChecksum": "b2a7eb1aa5d929631f3f728de551442e55fa56d1ee35f7d0ad4da7961877ab42",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-seguimiento-plan/generate_seguimiento.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-seguimiento-plan/generate_seguimiento.py",
+      "installedChecksum": "bfbe82b2fc1000f2447df9e3865a1c5ddf1bfabadb5fa09e4d443cdef495613b",
+      "templateChecksum": "bfbe82b2fc1000f2447df9e3865a1c5ddf1bfabadb5fa09e4d443cdef495613b",
+      "projectChecksum": "bfbe82b2fc1000f2447df9e3865a1c5ddf1bfabadb5fa09e4d443cdef495613b",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-seguimiento-plan/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-seguimiento-plan/SKILL.md",
+      "installedChecksum": "7deaaabae0018e7ad1d62bf1bb20c8b7f0dd977d990677f37e28e542453722ec",
+      "templateChecksum": "7deaaabae0018e7ad1d62bf1bb20c8b7f0dd977d990677f37e28e542453722ec",
+      "projectChecksum": "7deaaabae0018e7ad1d62bf1bb20c8b7f0dd977d990677f37e28e542453722ec",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-seguridad-linter/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-seguridad-linter/SKILL.md",
+      "installedChecksum": "4dc7e440058936af26ff0d08ec8d2a466b90d369da192b8394bc23aff8411736",
+      "templateChecksum": "4dc7e440058936af26ff0d08ec8d2a466b90d369da192b8394bc23aff8411736",
+      "projectChecksum": "4dc7e440058936af26ff0d08ec8d2a466b90d369da192b8394bc23aff8411736",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/aidlc_paths.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/aidlc_paths.py",
+      "installedChecksum": "0a6b1e27cc5524d8b5f4c4212c714ef4fe8a070306be850b52b9ec090b82fb7a",
+      "templateChecksum": "0a6b1e27cc5524d8b5f4c4212c714ef4fe8a070306be850b52b9ec090b82fb7a",
+      "projectChecksum": "0a6b1e27cc5524d8b5f4c4212c714ef4fe8a070306be850b52b9ec090b82fb7a",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/check_drift.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/check_drift.py",
+      "installedChecksum": "a25a7bb7aad896e22ab9dfa48d8a0b2b7dd5f7cbf0833d135cdaa49e6d543f19",
+      "templateChecksum": "a25a7bb7aad896e22ab9dfa48d8a0b2b7dd5f7cbf0833d135cdaa49e6d543f19",
+      "projectChecksum": "a25a7bb7aad896e22ab9dfa48d8a0b2b7dd5f7cbf0833d135cdaa49e6d543f19",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/generate_tracking_pdf.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/generate_tracking_pdf.py",
+      "installedChecksum": "93c30efe431528761fcfc69ff406325668b57ed49d8fc46fed671ad87a015b07",
+      "templateChecksum": "93c30efe431528761fcfc69ff406325668b57ed49d8fc46fed671ad87a015b07",
+      "projectChecksum": "93c30efe431528761fcfc69ff406325668b57ed49d8fc46fed671ad87a015b07",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/generate_tracking_report.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/generate_tracking_report.py",
+      "installedChecksum": "073859b38f60ff8c1a43525e9cfac0a537972edce17d18cdf8c7d088428b6989",
+      "templateChecksum": "073859b38f60ff8c1a43525e9cfac0a537972edce17d18cdf8c7d088428b6989",
+      "projectChecksum": "073859b38f60ff8c1a43525e9cfac0a537972edce17d18cdf8c7d088428b6989",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/SKILL.md",
+      "installedChecksum": "da7a2340695ff21ad2fa75d0bcf00664d9b6d17459ba0a803b11b01da7c8508a",
+      "templateChecksum": "da7a2340695ff21ad2fa75d0bcf00664d9b6d17459ba0a803b11b01da7c8508a",
+      "projectChecksum": "da7a2340695ff21ad2fa75d0bcf00664d9b6d17459ba0a803b11b01da7c8508a",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/story_mapping.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/story_mapping.py",
+      "installedChecksum": "0b1df3a4deeb63d966698847613c1902f4ae41e52a0f9c34039c3bb2b76ea003",
+      "templateChecksum": "0b1df3a4deeb63d966698847613c1902f4ae41e52a0f9c34039c3bb2b76ea003",
+      "projectChecksum": "0b1df3a4deeb63d966698847613c1902f4ae41e52a0f9c34039c3bb2b76ea003",
+      "status": "installed"
+    },
+    ".agents/skills/intelix-task-tracker/tracker_core.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/tracker_core.py",
+      "installedChecksum": "01cc182a0f241a7b8ee768338ab8641d45ff8b4ea34836fabed0ccb5f9c8bccc",
+      "templateChecksum": "01cc182a0f241a7b8ee768338ab8641d45ff8b4ea34836fabed0ccb5f9c8bccc",
+      "projectChecksum": "01cc182a0f241a7b8ee768338ab8641d45ff8b4ea34836fabed0ccb5f9c8bccc",
+      "status": "installed"
+    },
+    ".gitlab/intelix-ci.yml": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.gitlab/intelix-ci.yml",
+      "installedChecksum": "d222e0c0960ac5a7ffbc126ad67b6ce90d05cefb492f710fbc21a79cc72f73e3",
+      "templateChecksum": "d222e0c0960ac5a7ffbc126ad67b6ce90d05cefb492f710fbc21a79cc72f73e3",
+      "projectChecksum": "d222e0c0960ac5a7ffbc126ad67b6ce90d05cefb492f710fbc21a79cc72f73e3",
+      "status": "installed"
+    },
+    ".intelix/scripts/aidlc_paths.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/aidlc_paths.py",
+      "installedChecksum": "0d1be262e6eb36eadfa95ddd2ffde10506218139ca2294cbeea7ff0f2da8a671",
+      "templateChecksum": "0d1be262e6eb36eadfa95ddd2ffde10506218139ca2294cbeea7ff0f2da8a671",
+      "projectChecksum": "0d1be262e6eb36eadfa95ddd2ffde10506218139ca2294cbeea7ff0f2da8a671",
+      "status": "installed"
+    },
+    ".intelix/scripts/aidlc-paths.cjs": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/aidlc-paths.cjs",
+      "installedChecksum": "71e67230f6ba8919b8cb854358b82dde14a0ec27c3fac64ce91386043c42c292",
+      "templateChecksum": "71e67230f6ba8919b8cb854358b82dde14a0ec27c3fac64ce91386043c42c292",
+      "projectChecksum": "71e67230f6ba8919b8cb854358b82dde14a0ec27c3fac64ce91386043c42c292",
+      "status": "installed"
+    },
+    ".intelix/scripts/arquitectura_gate.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/arquitectura_gate.py",
+      "installedChecksum": "a9d57d53bd2f674639ecf050083c8fb4185c24bb1e1f5675869e9c3bc3e321aa",
+      "templateChecksum": "a9d57d53bd2f674639ecf050083c8fb4185c24bb1e1f5675869e9c3bc3e321aa",
+      "projectChecksum": "a9d57d53bd2f674639ecf050083c8fb4185c24bb1e1f5675869e9c3bc3e321aa",
+      "status": "installed"
+    },
+    ".intelix/scripts/devops_diagnostico.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/devops_diagnostico.py",
+      "installedChecksum": "ca4fbc713e3eb6fd494c78a77a152db6d29fd332e1ec4dc13e8f2f70e9b98198",
+      "templateChecksum": "ca4fbc713e3eb6fd494c78a77a152db6d29fd332e1ec4dc13e8f2f70e9b98198",
+      "projectChecksum": "ca4fbc713e3eb6fd494c78a77a152db6d29fd332e1ec4dc13e8f2f70e9b98198",
+      "status": "installed"
+    },
+    ".intelix/scripts/entregables/leer_entregables.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/entregables/leer_entregables.py",
+      "installedChecksum": "4447efdcfbe1a7f1629cc703f65c3c6841a25b1b8a57c75680ccdc6b2a477d0d",
+      "templateChecksum": "4447efdcfbe1a7f1629cc703f65c3c6841a25b1b8a57c75680ccdc6b2a477d0d",
+      "projectChecksum": "4447efdcfbe1a7f1629cc703f65c3c6841a25b1b8a57c75680ccdc6b2a477d0d",
+      "status": "installed"
+    },
+    ".intelix/scripts/entregables/seleccionar-commit.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/entregables/seleccionar-commit.js",
+      "installedChecksum": "fc74893d4425c8087b63a3b2ad0a723660ad258493bd53d64cf048fb150ce823",
+      "templateChecksum": "fc74893d4425c8087b63a3b2ad0a723660ad258493bd53d64cf048fb150ce823",
+      "projectChecksum": "fc74893d4425c8087b63a3b2ad0a723660ad258493bd53d64cf048fb150ce823",
+      "status": "installed"
+    },
+    ".intelix/scripts/estimacion_paths.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/estimacion_paths.py",
+      "installedChecksum": "3ff447c2f9af1e710d2769cbd4bfc9f75ff089624d0aac2d42b496b0fdc6b32e",
+      "templateChecksum": "3ff447c2f9af1e710d2769cbd4bfc9f75ff089624d0aac2d42b496b0fdc6b32e",
+      "projectChecksum": "3ff447c2f9af1e710d2769cbd4bfc9f75ff089624d0aac2d42b496b0fdc6b32e",
+      "status": "installed"
+    },
+    ".intelix/scripts/estimacion/aportes.mjs": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/estimacion/aportes.mjs",
+      "installedChecksum": "5d885dc5739188dbe92ec93857fcbca2fb0f573c80acc456c566e0e8381ba3ca",
+      "templateChecksum": "5d885dc5739188dbe92ec93857fcbca2fb0f573c80acc456c566e0e8381ba3ca",
+      "projectChecksum": "5d885dc5739188dbe92ec93857fcbca2fb0f573c80acc456c566e0e8381ba3ca",
+      "status": "installed"
+    },
+    ".intelix/scripts/estimacion/validar-baseline.mjs": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/estimacion/validar-baseline.mjs",
+      "installedChecksum": "1c241ac7d2420983be1b3d469559727cafbee6c8e5eefe01a6da641fe2aa6a5c",
+      "templateChecksum": "1c241ac7d2420983be1b3d469559727cafbee6c8e5eefe01a6da641fe2aa6a5c",
+      "projectChecksum": "1c241ac7d2420983be1b3d469559727cafbee6c8e5eefe01a6da641fe2aa6a5c",
+      "status": "installed"
+    },
+    ".intelix/scripts/git-flow/bootstrap-ramas.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/git-flow/bootstrap-ramas.js",
+      "installedChecksum": "8856925632dac2c1ed5957bf70057b4dbbc89f0dcf6c229640c2d01a91358d9c",
+      "templateChecksum": "8856925632dac2c1ed5957bf70057b4dbbc89f0dcf6c229640c2d01a91358d9c",
+      "projectChecksum": "8856925632dac2c1ed5957bf70057b4dbbc89f0dcf6c229640c2d01a91358d9c",
+      "status": "installed"
+    },
+    ".intelix/scripts/git-flow/commit-msg-security.sh": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/git-flow/commit-msg-security.sh",
+      "installedChecksum": "4d2f8b5b13c277790fc4409bdab026580b2469fff035f673c9ff12231ac965d6",
+      "templateChecksum": "4d2f8b5b13c277790fc4409bdab026580b2469fff035f673c9ff12231ac965d6",
+      "projectChecksum": "4d2f8b5b13c277790fc4409bdab026580b2469fff035f673c9ff12231ac965d6",
+      "status": "installed"
+    },
+    ".intelix/scripts/git-flow/configurar-gitlab.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/git-flow/configurar-gitlab.js",
+      "installedChecksum": "c3f1fcc433d3d7e3ca7ef74fa3e00f0c04eb820104ec02faa416490f65615e61",
+      "templateChecksum": "c3f1fcc433d3d7e3ca7ef74fa3e00f0c04eb820104ec02faa416490f65615e61",
+      "projectChecksum": "c3f1fcc433d3d7e3ca7ef74fa3e00f0c04eb820104ec02faa416490f65615e61",
+      "status": "installed"
+    },
+    ".intelix/scripts/git-flow/install-hook-commit.cjs": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/git-flow/install-hook-commit.cjs",
+      "installedChecksum": "57f3180ac54a34795297d9ff649b482fa0d44d5418db63505d4eeb011a27124c",
+      "templateChecksum": "57f3180ac54a34795297d9ff649b482fa0d44d5418db63505d4eeb011a27124c",
+      "projectChecksum": "57f3180ac54a34795297d9ff649b482fa0d44d5418db63505d4eeb011a27124c",
+      "status": "installed"
+    },
+    ".intelix/scripts/git-flow/nuevo-proyecto.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/git-flow/nuevo-proyecto.js",
+      "installedChecksum": "d6721891a0fcbd69f86b558f9ff2f09f433309d9c04b2424163c05b7abfd024c",
+      "templateChecksum": "d6721891a0fcbd69f86b558f9ff2f09f433309d9c04b2424163c05b7abfd024c",
+      "projectChecksum": "d6721891a0fcbd69f86b558f9ff2f09f433309d9c04b2424163c05b7abfd024c",
+      "status": "installed"
+    },
+    ".intelix/scripts/git-flow/prepare-commit-msg.cjs": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/git-flow/prepare-commit-msg.cjs",
+      "installedChecksum": "d1e07cc9bca3128d6678bcb48e0bcba4fa4a75d741fe7f8e03b3fea631f0d269",
+      "templateChecksum": "d1e07cc9bca3128d6678bcb48e0bcba4fa4a75d741fe7f8e03b3fea631f0d269",
+      "projectChecksum": "d1e07cc9bca3128d6678bcb48e0bcba4fa4a75d741fe7f8e03b3fea631f0d269",
+      "status": "installed"
+    },
+    ".intelix/scripts/inception_iterations.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/inception_iterations.py",
+      "installedChecksum": "1a2ce7fbd935ab95b7d2cc914f69c937e12f0e558a2e63692348cfcb75b6c219",
+      "templateChecksum": "1a2ce7fbd935ab95b7d2cc914f69c937e12f0e558a2e63692348cfcb75b6c219",
+      "projectChecksum": "1a2ce7fbd935ab95b7d2cc914f69c937e12f0e558a2e63692348cfcb75b6c219",
+      "status": "installed"
+    },
+    ".intelix/scripts/observador_tareas.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/observador_tareas.py",
+      "installedChecksum": "ab4311284743064a1b6aec0b260783beb4ad5fbff4a46be9ddb61f31fb9a9fe9",
+      "templateChecksum": "ab4311284743064a1b6aec0b260783beb4ad5fbff4a46be9ddb61f31fb9a9fe9",
+      "projectChecksum": "ab4311284743064a1b6aec0b260783beb4ad5fbff4a46be9ddb61f31fb9a9fe9",
+      "status": "installed"
+    },
+    ".intelix/scripts/validate_discovery_gate.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/validate_discovery_gate.py",
+      "installedChecksum": "124fe77ba08a72bf35850823096ff313ba97efb8019bdb3cccd63edd638e61ff",
+      "templateChecksum": "124fe77ba08a72bf35850823096ff313ba97efb8019bdb3cccd63edd638e61ff",
+      "projectChecksum": "124fe77ba08a72bf35850823096ff313ba97efb8019bdb3cccd63edd638e61ff",
+      "status": "installed"
+    },
+    ".intelix/scripts/verificar-file-to-markdown.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/verificar-file-to-markdown.js",
+      "installedChecksum": "63e5a543eaf4b5a3d26655deb1edfd4e3a7747d1b4d97c45a3beae8300669415",
+      "templateChecksum": "63e5a543eaf4b5a3d26655deb1edfd4e3a7747d1b4d97c45a3beae8300669415",
+      "projectChecksum": "63e5a543eaf4b5a3d26655deb1edfd4e3a7747d1b4d97c45a3beae8300669415",
+      "status": "installed"
+    },
+    ".intelix/scripts/verificar-sync-git.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/verificar-sync-git.js",
+      "installedChecksum": "e31541ac752970f6fc9cfc5e8690110904a7e3da12414d378523d85a307d7ce6",
+      "templateChecksum": "e31541ac752970f6fc9cfc5e8690110904a7e3da12414d378523d85a307d7ce6",
+      "projectChecksum": "e31541ac752970f6fc9cfc5e8690110904a7e3da12414d378523d85a307d7ce6",
+      "status": "installed"
+    },
+    ".intelix/scripts/verify_authorized_stack.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.intelix/scripts/verify_authorized_stack.py",
+      "installedChecksum": "4de5b870b50d9f75e6b948a816d86569fa4ee8473968e6ed9d1ad2694d316453",
+      "templateChecksum": "4de5b870b50d9f75e6b948a816d86569fa4ee8473968e6ed9d1ad2694d316453",
+      "projectChecksum": "4de5b870b50d9f75e6b948a816d86569fa4ee8473968e6ed9d1ad2694d316453",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-arquitectura-gate/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-arquitectura-gate/SKILL.md",
+      "installedChecksum": "cdc4d7f3274a1be6c2669230560e97197d367ddcb46a2fd6430d64746e6a1aec",
+      "templateChecksum": "cdc4d7f3274a1be6c2669230560e97197d367ddcb46a2fd6430d64746e6a1aec",
+      "projectChecksum": "cdc4d7f3274a1be6c2669230560e97197d367ddcb46a2fd6430d64746e6a1aec",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-certificacion/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-certificacion/SKILL.md",
+      "installedChecksum": "92a43f35f0ec48f171535578560a960eaa68b9ae1cfb7a6e0665c39dedd15e71",
+      "templateChecksum": "92a43f35f0ec48f171535578560a960eaa68b9ae1cfb7a6e0665c39dedd15e71",
+      "projectChecksum": "92a43f35f0ec48f171535578560a960eaa68b9ae1cfb7a6e0665c39dedd15e71",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-consolidado-avance/consolidado_core.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/consolidado_core.py",
+      "installedChecksum": "e90ad5434c5295cbb0e476166ab626f56f4b9da6cc900b4d344f4b564d513537",
+      "templateChecksum": "e90ad5434c5295cbb0e476166ab626f56f4b9da6cc900b4d344f4b564d513537",
+      "projectChecksum": "e90ad5434c5295cbb0e476166ab626f56f4b9da6cc900b4d344f4b564d513537",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-consolidado-avance/generar_consolidado.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/generar_consolidado.py",
+      "installedChecksum": "5b6687c39ef212b63fccf6af8687e4d3d33d0b97564e131ca0251a45204e5373",
+      "templateChecksum": "5b6687c39ef212b63fccf6af8687e4d3d33d0b97564e131ca0251a45204e5373",
+      "projectChecksum": "5b6687c39ef212b63fccf6af8687e4d3d33d0b97564e131ca0251a45204e5373",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-consolidado-avance/mis_tareas.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/mis_tareas.py",
+      "installedChecksum": "c6c18089557b72022943ee5a66292721778004e96b7e4cf6b718b78e7cf84460",
+      "templateChecksum": "c6c18089557b72022943ee5a66292721778004e96b7e4cf6b718b78e7cf84460",
+      "projectChecksum": "c6c18089557b72022943ee5a66292721778004e96b7e4cf6b718b78e7cf84460",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-consolidado-avance/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-consolidado-avance/SKILL.md",
+      "installedChecksum": "32b1ac08e39bdb2b6998365a7f6cb52f53db6c72b5b21571f041f5bba8df70b1",
+      "templateChecksum": "32b1ac08e39bdb2b6998365a7f6cb52f53db6c72b5b21571f041f5bba8df70b1",
+      "projectChecksum": "32b1ac08e39bdb2b6998365a7f6cb52f53db6c72b5b21571f041f5bba8df70b1",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-datalake-naming/hooks/db-naming-validator.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-datalake-naming/hooks/db-naming-validator.json",
+      "installedChecksum": "44ad7bf92e2574b5106162e0dfc0706738a5ad30087ca3a501271211f59dc13a",
+      "templateChecksum": "44ad7bf92e2574b5106162e0dfc0706738a5ad30087ca3a501271211f59dc13a",
+      "projectChecksum": "44ad7bf92e2574b5106162e0dfc0706738a5ad30087ca3a501271211f59dc13a",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-datalake-naming/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-datalake-naming/SKILL.md",
+      "installedChecksum": "3066aeee2bdbca863ec24bb5189795211971dea6161ffb03737b7ef7609cff9d",
+      "templateChecksum": "3066aeee2bdbca863ec24bb5189795211971dea6161ffb03737b7ef7609cff9d",
+      "projectChecksum": "3066aeee2bdbca863ec24bb5189795211971dea6161ffb03737b7ef7609cff9d",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-datalake-naming/validar_sql.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-datalake-naming/validar_sql.py",
+      "installedChecksum": "c38ac8b543233de9f54c7a495680fd0d2525b5ce0699e36bc18c1109c2115ad1",
+      "templateChecksum": "c38ac8b543233de9f54c7a495680fd0d2525b5ce0699e36bc18c1109c2115ad1",
+      "projectChecksum": "c38ac8b543233de9f54c7a495680fd0d2525b5ce0699e36bc18c1109c2115ad1",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/.env.example": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/.env.example",
+      "installedChecksum": "c2c6e0765103ead2be2b499f9b37400fcaebd1516bbe505cec69ed1fdd8a0048",
+      "templateChecksum": "c2c6e0765103ead2be2b499f9b37400fcaebd1516bbe505cec69ed1fdd8a0048",
+      "projectChecksum": "c2c6e0765103ead2be2b499f9b37400fcaebd1516bbe505cec69ed1fdd8a0048",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/config.yaml": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/config.yaml",
+      "installedChecksum": "3aab336b8a1e30e483ca2ae12af19d8c22690929d400238f1eac421ff281a0b4",
+      "templateChecksum": "3aab336b8a1e30e483ca2ae12af19d8c22690929d400238f1eac421ff281a0b4",
+      "projectChecksum": "3aab336b8a1e30e483ca2ae12af19d8c22690929d400238f1eac421ff281a0b4",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/generate.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/generate.py",
+      "installedChecksum": "da4cccc2ed0763cd42e70d299704f5c5a3d1f66207062483ac915de76009c263",
+      "templateChecksum": "da4cccc2ed0763cd42e70d299704f5c5a3d1f66207062483ac915de76009c263",
+      "projectChecksum": "da4cccc2ed0763cd42e70d299704f5c5a3d1f66207062483ac915de76009c263",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/README.md",
+      "installedChecksum": "4c27e1df93b6e8117995ab7d45ac05ebc7c3a93943556b17b691dd8e4ae4c5df",
+      "templateChecksum": "4c27e1df93b6e8117995ab7d45ac05ebc7c3a93943556b17b691dd8e4ae4c5df",
+      "projectChecksum": "4c27e1df93b6e8117995ab7d45ac05ebc7c3a93943556b17b691dd8e4ae4c5df",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/requirements.txt",
+      "installedChecksum": "6252860334936bab5eb34f15c3b64ef43db04d39ba9ef219eb72d9872f5b2256",
+      "templateChecksum": "6252860334936bab5eb34f15c3b64ef43db04d39ba9ef219eb72d9872f5b2256",
+      "projectChecksum": "6252860334936bab5eb34f15c3b64ef43db04d39ba9ef219eb72d9872f5b2256",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/SKILL.md",
+      "installedChecksum": "22c1220bf6782800a83308b3a9ce825bfb13aafce69742d500d17b8638f1e942",
+      "templateChecksum": "22c1220bf6782800a83308b3a9ce825bfb13aafce69742d500d17b8638f1e942",
+      "projectChecksum": "22c1220bf6782800a83308b3a9ce825bfb13aafce69742d500d17b8638f1e942",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/mysql.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/mysql.sql.tpl",
+      "installedChecksum": "28ca6404c922a2ecdb014330feea24cf484eff9d61feea72c24219b863ca9cd5",
+      "templateChecksum": "28ca6404c922a2ecdb014330feea24cf484eff9d61feea72c24219b863ca9cd5",
+      "projectChecksum": "28ca6404c922a2ecdb014330feea24cf484eff9d61feea72c24219b863ca9cd5",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/mysql.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/mysql.validate.sql.tpl",
+      "installedChecksum": "31641240098f874074a60ba9984f676e1e4278840ff8640d38b8371cd71eaf46",
+      "templateChecksum": "31641240098f874074a60ba9984f676e1e4278840ff8640d38b8371cd71eaf46",
+      "projectChecksum": "31641240098f874074a60ba9984f676e1e4278840ff8640d38b8371cd71eaf46",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/oracle.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/oracle.sql.tpl",
+      "installedChecksum": "ffb06c086157eb81aeb115f9b525baa5e07aef7978106cd80a7e31e1885a7290",
+      "templateChecksum": "ffb06c086157eb81aeb115f9b525baa5e07aef7978106cd80a7e31e1885a7290",
+      "projectChecksum": "ffb06c086157eb81aeb115f9b525baa5e07aef7978106cd80a7e31e1885a7290",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/oracle.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/oracle.validate.sql.tpl",
+      "installedChecksum": "a4d185bf4677a9c6e7eb652e708abcefefa37ab75693c2edb2fa325a904b72aa",
+      "templateChecksum": "a4d185bf4677a9c6e7eb652e708abcefefa37ab75693c2edb2fa325a904b72aa",
+      "projectChecksum": "a4d185bf4677a9c6e7eb652e708abcefefa37ab75693c2edb2fa325a904b72aa",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/postgresql.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/postgresql.sql.tpl",
+      "installedChecksum": "2d154f30aa760d40a56f8a30b8813fad60702b61ec7b91ef987b6802005b4115",
+      "templateChecksum": "2d154f30aa760d40a56f8a30b8813fad60702b61ec7b91ef987b6802005b4115",
+      "projectChecksum": "2d154f30aa760d40a56f8a30b8813fad60702b61ec7b91ef987b6802005b4115",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/postgresql.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/postgresql.validate.sql.tpl",
+      "installedChecksum": "0fb9263167e0283203995dc52b6571ff9377fa7f3dc0c0384b9286b85976993c",
+      "templateChecksum": "0fb9263167e0283203995dc52b6571ff9377fa7f3dc0c0384b9286b85976993c",
+      "projectChecksum": "0fb9263167e0283203995dc52b6571ff9377fa7f3dc0c0384b9286b85976993c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/sqlserver.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/sqlserver.sql.tpl",
+      "installedChecksum": "85f5103ec23afe0ef0912adbd79346013d8b7a50f688fb798cb8f87bb7b3494d",
+      "templateChecksum": "85f5103ec23afe0ef0912adbd79346013d8b7a50f688fb798cb8f87bb7b3494d",
+      "projectChecksum": "85f5103ec23afe0ef0912adbd79346013d8b7a50f688fb798cb8f87bb7b3494d",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/templates/sqlserver.validate.sql.tpl": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/sqlserver.validate.sql.tpl",
+      "installedChecksum": "067c8916813030a3a6356f9bed2103e5aa31e1c6d0e04c385a11cca8a75954cd",
+      "templateChecksum": "067c8916813030a3a6356f9bed2103e5aa31e1c6d0e04c385a11cca8a75954cd",
+      "projectChecksum": "067c8916813030a3a6356f9bed2103e5aa31e1c6d0e04c385a11cca8a75954cd",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-db-provisioning/validate.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-db-provisioning/validate.py",
+      "installedChecksum": "4875b151511a39f8c26130d03f5e2956d4ae30ac3123fed878059424359e300b",
+      "templateChecksum": "4875b151511a39f8c26130d03f5e2956d4ae30ac3123fed878059424359e300b",
+      "projectChecksum": "4875b151511a39f8c26130d03f5e2956d4ae30ac3123fed878059424359e300b",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-devops-diagnostico/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-devops-diagnostico/SKILL.md",
+      "installedChecksum": "9e58bb53b5da8d8bed49f5b492df209fb9c310d62fb61ea38dedf6cc41329dbe",
+      "templateChecksum": "9e58bb53b5da8d8bed49f5b492df209fb9c310d62fb61ea38dedf6cc41329dbe",
+      "projectChecksum": "9e58bb53b5da8d8bed49f5b492df209fb9c310d62fb61ea38dedf6cc41329dbe",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/references/aporte-estimacion.schema.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/aporte-estimacion.schema.json",
+      "installedChecksum": "84f5c075594f784652d0b189750a233a6db17a257c3eddc8c83cc146ad3d305b",
+      "templateChecksum": "84f5c075594f784652d0b189750a233a6db17a257c3eddc8c83cc146ad3d305b",
+      "projectChecksum": "84f5c075594f784652d0b189750a233a6db17a257c3eddc8c83cc146ad3d305b",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/references/aporte.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/aporte.example.json",
+      "installedChecksum": "5953eabbbba084bddce9d732c1b2730684e16252c305503ce74b3a4c13313651",
+      "templateChecksum": "5953eabbbba084bddce9d732c1b2730684e16252c305503ce74b3a4c13313651",
+      "projectChecksum": "5953eabbbba084bddce9d732c1b2730684e16252c305503ce74b3a4c13313651",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/references/estimacion-fases.multirrama.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/estimacion-fases.multirrama.example.json",
+      "installedChecksum": "a48e108c7db918bbf63e11c359797d4496a3ee1c02b3a8f8d726c321ca83bc09",
+      "templateChecksum": "a48e108c7db918bbf63e11c359797d4496a3ee1c02b3a8f8d726c321ca83bc09",
+      "projectChecksum": "a48e108c7db918bbf63e11c359797d4496a3ee1c02b3a8f8d726c321ca83bc09",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/references/plantilla-aporte-equipos.xlsx": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/plantilla-aporte-equipos.xlsx",
+      "installedChecksum": "ec4ce1cab84b931ed2990ab6e065275566a31383d63bcf18dbc12b40d806c1ff",
+      "templateChecksum": "ec4ce1cab84b931ed2990ab6e065275566a31383d63bcf18dbc12b40d806c1ff",
+      "projectChecksum": "ec4ce1cab84b931ed2990ab6e065275566a31383d63bcf18dbc12b40d806c1ff",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/references/project-config.multirrama.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/project-config.multirrama.example.json",
+      "installedChecksum": "6be0ca8c5a6d9d8aacc3fafe899feaac9a8bb2f8190a2a1a63379e38d8b60694",
+      "templateChecksum": "6be0ca8c5a6d9d8aacc3fafe899feaac9a8bb2f8190a2a1a63379e38d8b60694",
+      "projectChecksum": "6be0ca8c5a6d9d8aacc3fafe899feaac9a8bb2f8190a2a1a63379e38d8b60694",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/references/roster.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/references/roster.example.json",
+      "installedChecksum": "315291c61bca53a50c38744cff1ac868b2ea26b99436c45a59cb6461dd9d5112",
+      "templateChecksum": "315291c61bca53a50c38744cff1ac868b2ea26b99436c45a59cb6461dd9d5112",
+      "projectChecksum": "315291c61bca53a50c38744cff1ac868b2ea26b99436c45a59cb6461dd9d5112",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/requirements.txt",
+      "installedChecksum": "886ea41f2c62469338cff8ffe090e2110346d90ef75f906bfb3b39da012ff32c",
+      "templateChecksum": "886ea41f2c62469338cff8ffe090e2110346d90ef75f906bfb3b39da012ff32c",
+      "projectChecksum": "886ea41f2c62469338cff8ffe090e2110346d90ef75f906bfb3b39da012ff32c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/corrector_ortografico.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/corrector_ortografico.py",
+      "installedChecksum": "e63e93b7cf5ed676da0c8a2655dcc8fc431172f87f21fb70d55e04c264db6d9c",
+      "templateChecksum": "e63e93b7cf5ed676da0c8a2655dcc8fc431172f87f21fb70d55e04c264db6d9c",
+      "projectChecksum": "e63e93b7cf5ed676da0c8a2655dcc8fc431172f87f21fb70d55e04c264db6d9c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/crear_plantilla_aporte.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/crear_plantilla_aporte.py",
+      "installedChecksum": "5c3ee5dd574e639ec04c747b366de3f685524df91b215479ebf768954c9b86b7",
+      "templateChecksum": "5c3ee5dd574e639ec04c747b366de3f685524df91b215479ebf768954c9b86b7",
+      "projectChecksum": "5c3ee5dd574e639ec04c747b366de3f685524df91b215479ebf768954c9b86b7",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/estimacion-fases.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/estimacion-fases.example.json",
+      "installedChecksum": "3fbdb99b5b52cf697f470644b6f7f095084f1ccf0a87ba72f2f06538cfaf26f3",
+      "templateChecksum": "3fbdb99b5b52cf697f470644b6f7f095084f1ccf0a87ba72f2f06538cfaf26f3",
+      "projectChecksum": "3fbdb99b5b52cf697f470644b6f7f095084f1ccf0a87ba72f2f06538cfaf26f3",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/generate_estimacion_v3.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/generate_estimacion_v3.py",
+      "installedChecksum": "1e99347ea64334ee7b3691774efb7e4af9aa64aea4bb6b2805ba2af475bf4853",
+      "templateChecksum": "1e99347ea64334ee7b3691774efb7e4af9aa64aea4bb6b2805ba2af475bf4853",
+      "projectChecksum": "1e99347ea64334ee7b3691774efb7e4af9aa64aea4bb6b2805ba2af475bf4853",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/importar_aporte_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/importar_aporte_excel.py",
+      "installedChecksum": "48232eb55e29a579f9ce3b182140816bdbe7bb7ccb615c9ac2973b2dc3b48be6",
+      "templateChecksum": "48232eb55e29a579f9ce3b182140816bdbe7bb7ccb615c9ac2973b2dc3b48be6",
+      "projectChecksum": "48232eb55e29a579f9ce3b182140816bdbe7bb7ccb615c9ac2973b2dc3b48be6",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/project-config.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/project-config.example.json",
+      "installedChecksum": "d8cd60b18be864b0321625a69ecfc0ef7844875e0ef60094c62c74f79ee6c6cb",
+      "templateChecksum": "d8cd60b18be864b0321625a69ecfc0ef7844875e0ef60094c62c74f79ee6c6cb",
+      "projectChecksum": "d8cd60b18be864b0321625a69ecfc0ef7844875e0ef60094c62c74f79ee6c6cb",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/README.md",
+      "installedChecksum": "608aa175b2e093c8fbde7fbaebac4f81b4f0c746d156abd59a9947aa4c38b2d1",
+      "templateChecksum": "608aa175b2e093c8fbde7fbaebac4f81b4f0c746d156abd59a9947aa4c38b2d1",
+      "projectChecksum": "608aa175b2e093c8fbde7fbaebac4f81b4f0c746d156abd59a9947aa4c38b2d1",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/test_corrector_ortografico.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/test_corrector_ortografico.py",
+      "installedChecksum": "932d96bdf5a3f4338a7519a28bff9fdd35f1412f407221c4e7c5a7d2ca584024",
+      "templateChecksum": "932d96bdf5a3f4338a7519a28bff9fdd35f1412f407221c4e7c5a7d2ca584024",
+      "projectChecksum": "932d96bdf5a3f4338a7519a28bff9fdd35f1412f407221c4e7c5a7d2ca584024",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/test_generate_estimacion_v3.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/test_generate_estimacion_v3.py",
+      "installedChecksum": "6deece10da88bfb44f97d048d833b7ca04104842fe05d598be5e1fcd9ce5b6bb",
+      "templateChecksum": "6deece10da88bfb44f97d048d833b7ca04104842fe05d598be5e1fcd9ce5b6bb",
+      "projectChecksum": "6deece10da88bfb44f97d048d833b7ca04104842fe05d598be5e1fcd9ce5b6bb",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/scripts/test_importar_aporte_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/scripts/test_importar_aporte_excel.py",
+      "installedChecksum": "d820fa03112ddc710c1b481873ec16277ed6eba708c572fadf70675b8c5ea4ce",
+      "templateChecksum": "d820fa03112ddc710c1b481873ec16277ed6eba708c572fadf70675b8c5ea4ce",
+      "projectChecksum": "d820fa03112ddc710c1b481873ec16277ed6eba708c572fadf70675b8c5ea4ce",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-estimacion/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-estimacion/SKILL.md",
+      "installedChecksum": "846ea65793f0bc6d0c043de42c2e6972ef82deb2b4f5b440556d9d122471ce26",
+      "templateChecksum": "846ea65793f0bc6d0c043de42c2e6972ef82deb2b4f5b440556d9d122471ce26",
+      "projectChecksum": "846ea65793f0bc6d0c043de42c2e6972ef82deb2b4f5b440556d9d122471ce26",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-ficha-de-solicitud/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-ficha-de-solicitud/SKILL.md",
+      "installedChecksum": "375318802be23105d12ff53edaf2eea28a085dbf40745fd132442269432078dd",
+      "templateChecksum": "375318802be23105d12ff53edaf2eea28a085dbf40745fd132442269432078dd",
+      "projectChecksum": "375318802be23105d12ff53edaf2eea28a085dbf40745fd132442269432078dd",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-file-to-markdown/file-to-markdown.bat": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-file-to-markdown/file-to-markdown.bat",
+      "installedChecksum": "5d87b01527b08924700ac5852a362053956cf58d3e9b0537102cc7ecc868f8fd",
+      "templateChecksum": "5d87b01527b08924700ac5852a362053956cf58d3e9b0537102cc7ecc868f8fd",
+      "projectChecksum": "5d87b01527b08924700ac5852a362053956cf58d3e9b0537102cc7ecc868f8fd",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-file-to-markdown/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-file-to-markdown/SKILL.md",
+      "installedChecksum": "91a8355e18d64fada0a65598ecc254621d3fbd4f1cfd41a1a5415c70568cef53",
+      "templateChecksum": "91a8355e18d64fada0a65598ecc254621d3fbd4f1cfd41a1a5415c70568cef53",
+      "projectChecksum": "91a8355e18d64fada0a65598ecc254621d3fbd4f1cfd41a1a5415c70568cef53",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/componentes.css": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/componentes.css",
+      "installedChecksum": "44f9fa7b87b751951a49c7324b977ed3b744b9959599ed80cedaf15d6688b843",
+      "templateChecksum": "44f9fa7b87b751951a49c7324b977ed3b744b9959599ed80cedaf15d6688b843",
+      "projectChecksum": "44f9fa7b87b751951a49c7324b977ed3b744b9959599ed80cedaf15d6688b843",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/beval/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/beval/isotipo.svg",
+      "installedChecksum": "e642d3de22d16e46b5667422085bb9dddddf5ccf0857a6ea9cfd926e7b12dee5",
+      "templateChecksum": "e642d3de22d16e46b5667422085bb9dddddf5ccf0857a6ea9cfd926e7b12dee5",
+      "projectChecksum": "e642d3de22d16e46b5667422085bb9dddddf5ccf0857a6ea9cfd926e7b12dee5",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/beval/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/beval/logo.svg",
+      "installedChecksum": "41451b8b8ad2cbeb07c63684ece6831dc4bc1443e935835b34a7eadc664332b9",
+      "templateChecksum": "41451b8b8ad2cbeb07c63684ece6831dc4bc1443e935835b34a7eadc664332b9",
+      "projectChecksum": "41451b8b8ad2cbeb07c63684ece6831dc4bc1443e935835b34a7eadc664332b9",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/isotipo.svg",
+      "installedChecksum": "64e218aecf7b05f28dda8341be6ee5588c501ecf37a2ac9e61e30963d18f2530",
+      "templateChecksum": "64e218aecf7b05f28dda8341be6ee5588c501ecf37a2ac9e61e30963d18f2530",
+      "projectChecksum": "64e218aecf7b05f28dda8341be6ee5588c501ecf37a2ac9e61e30963d18f2530",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/cofersa/logo.svg",
+      "installedChecksum": "0163d953207d7e30a4c7601de3ecb4f2094868e5a09b38838f34856d78ae242b",
+      "templateChecksum": "0163d953207d7e30a4c7601de3ecb4f2094868e5a09b38838f34856d78ae242b",
+      "projectChecksum": "0163d953207d7e30a4c7601de3ecb4f2094868e5a09b38838f34856d78ae242b",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/febeca/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/febeca/isotipo.svg",
+      "installedChecksum": "24b95e1aab6cc08c421261cbfb7ef554adfb7cd20a062e564639c343aa7f23fc",
+      "templateChecksum": "24b95e1aab6cc08c421261cbfb7ef554adfb7cd20a062e564639c343aa7f23fc",
+      "projectChecksum": "24b95e1aab6cc08c421261cbfb7ef554adfb7cd20a062e564639c343aa7f23fc",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/febeca/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/febeca/logo.svg",
+      "installedChecksum": "6d872cddde32b858318bc4ae76db0024a5731a536b078a5d1f4b4983f194f1b7",
+      "templateChecksum": "6d872cddde32b858318bc4ae76db0024a5731a536b078a5d1f4b4983f194f1b7",
+      "projectChecksum": "6d872cddde32b858318bc4ae76db0024a5731a536b078a5d1f4b4983f194f1b7",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/mayoreo/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/mayoreo/logo.svg",
+      "installedChecksum": "d41adb45d55c06d1db16cb17abef1a8d2d5f43f69ef42c87aa56c4f56822da16",
+      "templateChecksum": "d41adb45d55c06d1db16cb17abef1a8d2d5f43f69ef42c87aa56c4f56822da16",
+      "projectChecksum": "d41adb45d55c06d1db16cb17abef1a8d2d5f43f69ef42c87aa56c4f56822da16",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/isotipo.svg",
+      "installedChecksum": "67b2a342c8a69b517aca7d37f0105d9e9f9312fd1831cb92b69fedf71e1d7a3b",
+      "templateChecksum": "67b2a342c8a69b517aca7d37f0105d9e9f9312fd1831cb92b69fedf71e1d7a3b",
+      "projectChecksum": "67b2a342c8a69b517aca7d37f0105d9e9f9312fd1831cb92b69fedf71e1d7a3b",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/mundipartes/logo.svg",
+      "installedChecksum": "d7073a7b66fcfa76c191fe5278beb41738a8d3100802d4830f84270ee9829278",
+      "templateChecksum": "d7073a7b66fcfa76c191fe5278beb41738a8d3100802d4830f84270ee9829278",
+      "projectChecksum": "d7073a7b66fcfa76c191fe5278beb41738a8d3100802d4830f84270ee9829278",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/prisma/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/prisma/isotipo.svg",
+      "installedChecksum": "8d9351d9e4c3fea8706effc7e127ab247e524eaf5cc0a8d37aae82e15150c0d3",
+      "templateChecksum": "8d9351d9e4c3fea8706effc7e127ab247e524eaf5cc0a8d37aae82e15150c0d3",
+      "projectChecksum": "8d9351d9e4c3fea8706effc7e127ab247e524eaf5cc0a8d37aae82e15150c0d3",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/prisma/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/prisma/logo.svg",
+      "installedChecksum": "00ea9dad21ebc2f1c6d5ab74e635d9585da528fccb83c914bd33831ce0c54d11",
+      "templateChecksum": "00ea9dad21ebc2f1c6d5ab74e635d9585da528fccb83c914bd33831ce0c54d11",
+      "projectChecksum": "00ea9dad21ebc2f1c6d5ab74e635d9585da528fccb83c914bd33831ce0c54d11",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/isotipo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/isotipo.svg",
+      "installedChecksum": "04ee0207b604d46f975f1e46afa120c603a0396caf349f957f00e15dc0c74e92",
+      "templateChecksum": "04ee0207b604d46f975f1e46afa120c603a0396caf349f957f00e15dc0c74e92",
+      "projectChecksum": "04ee0207b604d46f975f1e46afa120c603a0396caf349f957f00e15dc0c74e92",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/logo.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/marcas/sillaca/logo.svg",
+      "installedChecksum": "8ee9aaf72fd1e0451a91288d1b260e9c236cad7fd6a51e83651afa33a5bb44e5",
+      "templateChecksum": "8ee9aaf72fd1e0451a91288d1b260e9c236cad7fd6a51e83651afa33a5bb44e5",
+      "projectChecksum": "8ee9aaf72fd1e0451a91288d1b260e9c236cad7fd6a51e83651afa33a5bb44e5",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/plantilla.html": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/plantilla.html",
+      "installedChecksum": "b2c23fcc69132bc06f1b20b5bfe60fa9bfe599695db0b108384aadde1b91500e",
+      "templateChecksum": "b2c23fcc69132bc06f1b20b5bfe60fa9bfe599695db0b108384aadde1b91500e",
+      "projectChecksum": "b2c23fcc69132bc06f1b20b5bfe60fa9bfe599695db0b108384aadde1b91500e",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/tokens.css": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/tokens.css",
+      "installedChecksum": "868b8c16ccec5a8e00d64dc9fbe7ea078933960b77541f44ee7d18e42e29fb4a",
+      "templateChecksum": "868b8c16ccec5a8e00d64dc9fbe7ea078933960b77541f44ee7d18e42e29fb4a",
+      "projectChecksum": "868b8c16ccec5a8e00d64dc9fbe7ea078933960b77541f44ee7d18e42e29fb4a",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/assets/tokens.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/assets/tokens.json",
+      "installedChecksum": "5eaefefe655ce3b8f61c58d6f2cb28421b7961d3b6f4a65a1a366a4ae98176d1",
+      "templateChecksum": "5eaefefe655ce3b8f61c58d6f2cb28421b7961d3b6f4a65a1a366a4ae98176d1",
+      "projectChecksum": "5eaefefe655ce3b8f61c58d6f2cb28421b7961d3b6f4a65a1a366a4ae98176d1",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/references/reglas-identidad-visual.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/references/reglas-identidad-visual.md",
+      "installedChecksum": "33ecefb5c4023a949f1147876a026e806e6dc60d11e5e84c713ff50bff6c7331",
+      "templateChecksum": "33ecefb5c4023a949f1147876a026e806e6dc60d11e5e84c713ff50bff6c7331",
+      "projectChecksum": "33ecefb5c4023a949f1147876a026e806e6dc60d11e5e84c713ff50bff6c7331",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-frontend-mayoreo/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-frontend-mayoreo/SKILL.md",
+      "installedChecksum": "31e1419b4991795b00249e2532ef463b66e754b28f9da86a9ad6414b169d111c",
+      "templateChecksum": "31e1419b4991795b00249e2532ef463b66e754b28f9da86a9ad6414b169d111c",
+      "projectChecksum": "31e1419b4991795b00249e2532ef463b66e754b28f9da86a9ad6414b169d111c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-git-flow/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-git-flow/SKILL.md",
+      "installedChecksum": "35c6c30ab65f5343cf31cec83e5302f895ce70ed6401f5dd2c5a7d5da6c380ab",
+      "templateChecksum": "35c6c30ab65f5343cf31cec83e5302f895ce70ed6401f5dd2c5a7d5da6c380ab",
+      "projectChecksum": "35c6c30ab65f5343cf31cec83e5302f895ce70ed6401f5dd2c5a7d5da6c380ab",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-inception-iterations/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-inception-iterations/SKILL.md",
+      "installedChecksum": "7431200baf65fc121e184d25935bc890e3ad0077cbe155c5778a969146f9b051",
+      "templateChecksum": "7431200baf65fc121e184d25935bc890e3ad0077cbe155c5778a969146f9b051",
+      "projectChecksum": "7431200baf65fc121e184d25935bc890e3ad0077cbe155c5778a969146f9b051",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-mobile-kmp/references/criterios-mobile-kmp.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/references/criterios-mobile-kmp.md",
+      "installedChecksum": "2ccc613d72e93005785a475f1664a7939da04eaa19f544ebfb8a8e5f15782412",
+      "templateChecksum": "2ccc613d72e93005785a475f1664a7939da04eaa19f544ebfb8a8e5f15782412",
+      "projectChecksum": "2ccc613d72e93005785a475f1664a7939da04eaa19f544ebfb8a8e5f15782412",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-mobile-kmp/references/estandar-afv-mayoreo.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/references/estandar-afv-mayoreo.md",
+      "installedChecksum": "927228fc8448bd82b2676794797c776dfcf4b55eaf6e577216e65b950755b252",
+      "templateChecksum": "927228fc8448bd82b2676794797c776dfcf4b55eaf6e577216e65b950755b252",
+      "projectChecksum": "927228fc8448bd82b2676794797c776dfcf4b55eaf6e577216e65b950755b252",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-mobile-kmp/references/estandar-arquitectura-kmp.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/references/estandar-arquitectura-kmp.md",
+      "installedChecksum": "b6c5af9c3e8190da794fa25cc3415bad0a52aa1db39bb70a89d5c3469189df08",
+      "templateChecksum": "b6c5af9c3e8190da794fa25cc3415bad0a52aa1db39bb70a89d5c3469189df08",
+      "projectChecksum": "b6c5af9c3e8190da794fa25cc3415bad0a52aa1db39bb70a89d5c3469189df08",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-mobile-kmp/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-mobile-kmp/SKILL.md",
+      "installedChecksum": "a780b3460669263e473915df718c4784cd8725f3e66b8bf1013a230aec41e6fc",
+      "templateChecksum": "a780b3460669263e473915df718c4784cd8725f3e66b8bf1013a230aec41e6fc",
+      "projectChecksum": "a780b3460669263e473915df718c4784cd8725f3e66b8bf1013a230aec41e6fc",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-objetivos-y-plan-trabajo/references/plantilla-plan-trabajo.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-objetivos-y-plan-trabajo/references/plantilla-plan-trabajo.md",
+      "installedChecksum": "4f8a85b756cb9f5d37dfd3ffcf6b7c64846cc12916b53800209d70105930c67d",
+      "templateChecksum": "4f8a85b756cb9f5d37dfd3ffcf6b7c64846cc12916b53800209d70105930c67d",
+      "projectChecksum": "4f8a85b756cb9f5d37dfd3ffcf6b7c64846cc12916b53800209d70105930c67d",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-objetivos-y-plan-trabajo/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-objetivos-y-plan-trabajo/SKILL.md",
+      "installedChecksum": "dbeb7daedea4cef196e5a8625f793d6b2706d9735e25c2e01f7ca89a0491d614",
+      "templateChecksum": "dbeb7daedea4cef196e5a8625f793d6b2706d9735e25c2e01f7ca89a0491d614",
+      "projectChecksum": "dbeb7daedea4cef196e5a8625f793d6b2706d9735e25c2e01f7ca89a0491d614",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-observador-tareas/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-observador-tareas/SKILL.md",
+      "installedChecksum": "fa601b65678d8a673e5c93d88fd51c05be8022b2427874cecaef3392641c0648",
+      "templateChecksum": "fa601b65678d8a673e5c93d88fd51c05be8022b2427874cecaef3392641c0648",
+      "projectChecksum": "fa601b65678d8a673e5c93d88fd51c05be8022b2427874cecaef3392641c0648",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-project-docs-html/example_config.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/example_config.json",
+      "installedChecksum": "8f64e0ef76644ef235659a9ed708c314781ded94829daf9086e896fd3a678c24",
+      "templateChecksum": "8f64e0ef76644ef235659a9ed708c314781ded94829daf9086e896fd3a678c24",
+      "projectChecksum": "8f64e0ef76644ef235659a9ed708c314781ded94829daf9086e896fd3a678c24",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-project-docs-html/generate_docs_html.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/generate_docs_html.py",
+      "installedChecksum": "b8142b84272bd905a1ba1a2d080eb43011cd87e5670da90b6706be173c98636f",
+      "templateChecksum": "b8142b84272bd905a1ba1a2d080eb43011cd87e5670da90b6706be173c98636f",
+      "projectChecksum": "b8142b84272bd905a1ba1a2d080eb43011cd87e5670da90b6706be173c98636f",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-project-docs-html/generate_requirements_matrix_html.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/generate_requirements_matrix_html.py",
+      "installedChecksum": "18b15ba12145d14441b3b308124daf2ee341e6247789b8f861d8ca7be7537dd8",
+      "templateChecksum": "18b15ba12145d14441b3b308124daf2ee341e6247789b8f861d8ca7be7537dd8",
+      "projectChecksum": "18b15ba12145d14441b3b308124daf2ee341e6247789b8f861d8ca7be7537dd8",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-project-docs-html/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/requirements.txt",
+      "installedChecksum": "26c346f5c912dc5eb86e6925a04b67aa06b1a77ca4d1a832f025fe0d22dcbc9c",
+      "templateChecksum": "26c346f5c912dc5eb86e6925a04b67aa06b1a77ca4d1a832f025fe0d22dcbc9c",
+      "projectChecksum": "26c346f5c912dc5eb86e6925a04b67aa06b1a77ca4d1a832f025fe0d22dcbc9c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-project-docs-html/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-project-docs-html/SKILL.md",
+      "installedChecksum": "0c5908b994e26d1e5ecce07815fb83796c4792e09ed473ac45f7ea0bc26df1e3",
+      "templateChecksum": "0c5908b994e26d1e5ecce07815fb83796c4792e09ed473ac45f7ea0bc26df1e3",
+      "projectChecksum": "0c5908b994e26d1e5ecce07815fb83796c4792e09ed473ac45f7ea0bc26df1e3",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-prueba-funcionamiento/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-prueba-funcionamiento/SKILL.md",
+      "installedChecksum": "e97bd4d1be3db73b84f4d075764c7f5c5a8d8895c6d3bdd95938d2e8acceeb9d",
+      "templateChecksum": "e97bd4d1be3db73b84f4d075764c7f5c5a8d8895c6d3bdd95938d2e8acceeb9d",
+      "projectChecksum": "e97bd4d1be3db73b84f4d075764c7f5c5a8d8895c6d3bdd95938d2e8acceeb9d",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-qa-gate/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-qa-gate/SKILL.md",
+      "installedChecksum": "f352a367e242fed09833b90b823e418491a90fc8ecc89b81f81d92e523a3172b",
+      "templateChecksum": "f352a367e242fed09833b90b823e418491a90fc8ecc89b81f81d92e523a3172b",
+      "projectChecksum": "f352a367e242fed09833b90b823e418491a90fc8ecc89b81f81d92e523a3172b",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-excel/assets/logointelix-sin-fondo.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/assets/logointelix-sin-fondo.png",
+      "installedChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "templateChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "projectChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-excel/example_input.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/example_input.json",
+      "installedChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "templateChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "projectChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-excel/generate_requirements_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/generate_requirements_excel.py",
+      "installedChecksum": "1f784ed66167b3d83f54cde5802b55e62f63ef776aefa4d7a5073b5c1e9d4f42",
+      "templateChecksum": "1f784ed66167b3d83f54cde5802b55e62f63ef776aefa4d7a5073b5c1e9d4f42",
+      "projectChecksum": "1f784ed66167b3d83f54cde5802b55e62f63ef776aefa4d7a5073b5c1e9d4f42",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-excel/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/README.md",
+      "installedChecksum": "5731cabe6048fc434c543416e7b6d3e13493427b7ce89ebe028c732a06449dce",
+      "templateChecksum": "5731cabe6048fc434c543416e7b6d3e13493427b7ce89ebe028c732a06449dce",
+      "projectChecksum": "5731cabe6048fc434c543416e7b6d3e13493427b7ce89ebe028c732a06449dce",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-excel/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/requirements.txt",
+      "installedChecksum": "ae999682b2f7352207717c5d54c7090061f43f56fddba3fe070ecc1b86d105f6",
+      "templateChecksum": "ae999682b2f7352207717c5d54c7090061f43f56fddba3fe070ecc1b86d105f6",
+      "projectChecksum": "ae999682b2f7352207717c5d54c7090061f43f56fddba3fe070ecc1b86d105f6",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-excel/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-excel/SKILL.md",
+      "installedChecksum": "616678a2d65f83f68021a9eae5b6ae89d14810b3cedb2babb89ca3cbbf51fa5a",
+      "templateChecksum": "616678a2d65f83f68021a9eae5b6ae89d14810b3cedb2babb89ca3cbbf51fa5a",
+      "projectChecksum": "616678a2d65f83f68021a9eae5b6ae89d14810b3cedb2babb89ca3cbbf51fa5a",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-pdf/assets/logointelix-sin-fondo.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/assets/logointelix-sin-fondo.png",
+      "installedChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "templateChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "projectChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-pdf/example_input.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/example_input.json",
+      "installedChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "templateChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "projectChecksum": "d8f9075719fecad2527675bc3d69087119861da1e32bfda5afbea4518eaa3945",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-pdf/generate_requirements_pdf.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/generate_requirements_pdf.py",
+      "installedChecksum": "99780c8899195b21dea583f9cac09708ed8f963ce2ee7195a5b07e274b415d9a",
+      "templateChecksum": "99780c8899195b21dea583f9cac09708ed8f963ce2ee7195a5b07e274b415d9a",
+      "projectChecksum": "99780c8899195b21dea583f9cac09708ed8f963ce2ee7195a5b07e274b415d9a",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-pdf/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/README.md",
+      "installedChecksum": "6e6c5e60678e8cbb741e3169a99acbfbab8c3075deaa9d38f4c86e2e7c4e5c13",
+      "templateChecksum": "6e6c5e60678e8cbb741e3169a99acbfbab8c3075deaa9d38f4c86e2e7c4e5c13",
+      "projectChecksum": "6e6c5e60678e8cbb741e3169a99acbfbab8c3075deaa9d38f4c86e2e7c4e5c13",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-pdf/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/requirements.txt",
+      "installedChecksum": "b2458912fe7373043bc31bfbbe2d44af24ba2d41a46023933735c852d5beab8f",
+      "templateChecksum": "b2458912fe7373043bc31bfbbe2d44af24ba2d41a46023933735c852d5beab8f",
+      "projectChecksum": "b2458912fe7373043bc31bfbbe2d44af24ba2d41a46023933735c852d5beab8f",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-requirements-matrix-pdf/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-requirements-matrix-pdf/SKILL.md",
+      "installedChecksum": "b27acd7540ec981df6386adf17e6a95e812e5357946d288802ded6067138abcc",
+      "templateChecksum": "b27acd7540ec981df6386adf17e6a95e812e5357946d288802ded6067138abcc",
+      "projectChecksum": "b27acd7540ec981df6386adf17e6a95e812e5357946d288802ded6067138abcc",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/assets/logo-intelix.svg": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/assets/logo-intelix.svg",
+      "installedChecksum": "b056e56a4b5b288f86cb4f1909bb7e101956218f523af946365deacb4b1fe51c",
+      "templateChecksum": "b056e56a4b5b288f86cb4f1909bb7e101956218f523af946365deacb4b1fe51c",
+      "projectChecksum": "b056e56a4b5b288f86cb4f1909bb7e101956218f523af946365deacb4b1fe51c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/assets/logointelix-sin-fondo.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/assets/logointelix-sin-fondo.png",
+      "installedChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "templateChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "projectChecksum": "37747af71699df844d6f91a9c2bff3e1ed4468ed6e158792d4e66aa0980abb34",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/assets/roadmap-template.html": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/assets/roadmap-template.html",
+      "installedChecksum": "6de5a35a85defc8efa188c371bde01a176de2fc4171c737671fcbfa7e128fc34",
+      "templateChecksum": "6de5a35a85defc8efa188c371bde01a176de2fc4171c737671fcbfa7e128fc34",
+      "projectChecksum": "6de5a35a85defc8efa188c371bde01a176de2fc4171c737671fcbfa7e128fc34",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/config.example.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/config.example.json",
+      "installedChecksum": "d1a22240ca56920a49428ae7aa26b9b66187e504b3e67b6bab6867a088a72691",
+      "templateChecksum": "d1a22240ca56920a49428ae7aa26b9b66187e504b3e67b6bab6867a088a72691",
+      "projectChecksum": "d1a22240ca56920a49428ae7aa26b9b66187e504b3e67b6bab6867a088a72691",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/config.roadmap.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/config.roadmap.json",
+      "installedChecksum": "1c1550e2daba8bfa2699c927210c734a709e2fdbdbab8c2dcf5f9dbc93da5cd2",
+      "templateChecksum": "1c1550e2daba8bfa2699c927210c734a709e2fdbdbab8c2dcf5f9dbc93da5cd2",
+      "projectChecksum": "1c1550e2daba8bfa2699c927210c734a709e2fdbdbab8c2dcf5f9dbc93da5cd2",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/generate_example_excel.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/generate_example_excel.py",
+      "installedChecksum": "ec21efe4261fc1127b8202be07bfc1c786f384a50d0134e7cdc43444e9fe4b62",
+      "templateChecksum": "ec21efe4261fc1127b8202be07bfc1c786f384a50d0134e7cdc43444e9fe4b62",
+      "projectChecksum": "ec21efe4261fc1127b8202be07bfc1c786f384a50d0134e7cdc43444e9fe4b62",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/generate_roadmap.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/generate_roadmap.py",
+      "installedChecksum": "00b0a066a454588b4c0a4325690428d83a726409d763bc35e33823b95b986125",
+      "templateChecksum": "00b0a066a454588b4c0a4325690428d83a726409d763bc35e33823b95b986125",
+      "projectChecksum": "00b0a066a454588b4c0a4325690428d83a726409d763bc35e33823b95b986125",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/input.example.xlsx": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/input.example.xlsx",
+      "installedChecksum": "302d94fdb416472a8e0b2e21d43aa7c313e66e6f1981332e8e0644f7f623ede1",
+      "templateChecksum": "302d94fdb416472a8e0b2e21d43aa7c313e66e6f1981332e8e0644f7f623ede1",
+      "projectChecksum": "302d94fdb416472a8e0b2e21d43aa7c313e66e6f1981332e8e0644f7f623ede1",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/layout.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/layout.py",
+      "installedChecksum": "c8dd0818229af0b1f43ce4a9ecab02ff1f3e6a238e0f01cddb26d200cc6705ae",
+      "templateChecksum": "c8dd0818229af0b1f43ce4a9ecab02ff1f3e6a238e0f01cddb26d200cc6705ae",
+      "projectChecksum": "c8dd0818229af0b1f43ce4a9ecab02ff1f3e6a238e0f01cddb26d200cc6705ae",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/README.md",
+      "installedChecksum": "07c04cf5c933d4128406586260b8ee62031900f155d4d5b0f6aeb05b7a42f39c",
+      "templateChecksum": "07c04cf5c933d4128406586260b8ee62031900f155d4d5b0f6aeb05b7a42f39c",
+      "projectChecksum": "07c04cf5c933d4128406586260b8ee62031900f155d4d5b0f6aeb05b7a42f39c",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/requirements.txt": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/requirements.txt",
+      "installedChecksum": "93332e0cffc5e28758110b7e7cb891dccd21b59b7db188c1a9fd36d5604beeb9",
+      "templateChecksum": "93332e0cffc5e28758110b7e7cb891dccd21b59b7db188c1a9fd36d5604beeb9",
+      "projectChecksum": "93332e0cffc5e28758110b7e7cb891dccd21b59b7db188c1a9fd36d5604beeb9",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-roadmap-generator-html/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-roadmap-generator-html/SKILL.md",
+      "installedChecksum": "b2a7eb1aa5d929631f3f728de551442e55fa56d1ee35f7d0ad4da7961877ab42",
+      "templateChecksum": "b2a7eb1aa5d929631f3f728de551442e55fa56d1ee35f7d0ad4da7961877ab42",
+      "projectChecksum": "b2a7eb1aa5d929631f3f728de551442e55fa56d1ee35f7d0ad4da7961877ab42",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-seguimiento-plan/generate_seguimiento.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-seguimiento-plan/generate_seguimiento.py",
+      "installedChecksum": "bfbe82b2fc1000f2447df9e3865a1c5ddf1bfabadb5fa09e4d443cdef495613b",
+      "templateChecksum": "bfbe82b2fc1000f2447df9e3865a1c5ddf1bfabadb5fa09e4d443cdef495613b",
+      "projectChecksum": "bfbe82b2fc1000f2447df9e3865a1c5ddf1bfabadb5fa09e4d443cdef495613b",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-seguimiento-plan/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-seguimiento-plan/SKILL.md",
+      "installedChecksum": "7deaaabae0018e7ad1d62bf1bb20c8b7f0dd977d990677f37e28e542453722ec",
+      "templateChecksum": "7deaaabae0018e7ad1d62bf1bb20c8b7f0dd977d990677f37e28e542453722ec",
+      "projectChecksum": "7deaaabae0018e7ad1d62bf1bb20c8b7f0dd977d990677f37e28e542453722ec",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-seguridad-linter/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-seguridad-linter/SKILL.md",
+      "installedChecksum": "4dc7e440058936af26ff0d08ec8d2a466b90d369da192b8394bc23aff8411736",
+      "templateChecksum": "4dc7e440058936af26ff0d08ec8d2a466b90d369da192b8394bc23aff8411736",
+      "projectChecksum": "4dc7e440058936af26ff0d08ec8d2a466b90d369da192b8394bc23aff8411736",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/aidlc_paths.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/aidlc_paths.py",
+      "installedChecksum": "0a6b1e27cc5524d8b5f4c4212c714ef4fe8a070306be850b52b9ec090b82fb7a",
+      "templateChecksum": "0a6b1e27cc5524d8b5f4c4212c714ef4fe8a070306be850b52b9ec090b82fb7a",
+      "projectChecksum": "0a6b1e27cc5524d8b5f4c4212c714ef4fe8a070306be850b52b9ec090b82fb7a",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/check_drift.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/check_drift.py",
+      "installedChecksum": "a25a7bb7aad896e22ab9dfa48d8a0b2b7dd5f7cbf0833d135cdaa49e6d543f19",
+      "templateChecksum": "a25a7bb7aad896e22ab9dfa48d8a0b2b7dd5f7cbf0833d135cdaa49e6d543f19",
+      "projectChecksum": "a25a7bb7aad896e22ab9dfa48d8a0b2b7dd5f7cbf0833d135cdaa49e6d543f19",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/generate_tracking_pdf.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/generate_tracking_pdf.py",
+      "installedChecksum": "93c30efe431528761fcfc69ff406325668b57ed49d8fc46fed671ad87a015b07",
+      "templateChecksum": "93c30efe431528761fcfc69ff406325668b57ed49d8fc46fed671ad87a015b07",
+      "projectChecksum": "93c30efe431528761fcfc69ff406325668b57ed49d8fc46fed671ad87a015b07",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/generate_tracking_report.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/generate_tracking_report.py",
+      "installedChecksum": "073859b38f60ff8c1a43525e9cfac0a537972edce17d18cdf8c7d088428b6989",
+      "templateChecksum": "073859b38f60ff8c1a43525e9cfac0a537972edce17d18cdf8c7d088428b6989",
+      "projectChecksum": "073859b38f60ff8c1a43525e9cfac0a537972edce17d18cdf8c7d088428b6989",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/SKILL.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/SKILL.md",
+      "installedChecksum": "da7a2340695ff21ad2fa75d0bcf00664d9b6d17459ba0a803b11b01da7c8508a",
+      "templateChecksum": "da7a2340695ff21ad2fa75d0bcf00664d9b6d17459ba0a803b11b01da7c8508a",
+      "projectChecksum": "da7a2340695ff21ad2fa75d0bcf00664d9b6d17459ba0a803b11b01da7c8508a",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/story_mapping.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/story_mapping.py",
+      "installedChecksum": "0b1df3a4deeb63d966698847613c1902f4ae41e52a0f9c34039c3bb2b76ea003",
+      "templateChecksum": "0b1df3a4deeb63d966698847613c1902f4ae41e52a0f9c34039c3bb2b76ea003",
+      "projectChecksum": "0b1df3a4deeb63d966698847613c1902f4ae41e52a0f9c34039c3bb2b76ea003",
+      "status": "installed"
+    },
+    ".kiro/skills/intelix-task-tracker/tracker_core.py": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/skills/intelix-task-tracker/tracker_core.py",
+      "installedChecksum": "01cc182a0f241a7b8ee768338ab8641d45ff8b4ea34836fabed0ccb5f9c8bccc",
+      "templateChecksum": "01cc182a0f241a7b8ee768338ab8641d45ff8b4ea34836fabed0ccb5f9c8bccc",
+      "projectChecksum": "01cc182a0f241a7b8ee768338ab8641d45ff8b4ea34836fabed0ccb5f9c8bccc",
+      "status": "installed"
+    },
+    ".kiro/steering/aidlc-project.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.kiro/steering/aidlc-project.md",
+      "installedChecksum": "c7c82b1a2c2c9d63c037a3bfd33329997863b178db7b12788608899ff1c0dc75",
+      "templateChecksum": "c7c82b1a2c2c9d63c037a3bfd33329997863b178db7b12788608899ff1c0dc75",
+      "projectChecksum": "c7c82b1a2c2c9d63c037a3bfd33329997863b178db7b12788608899ff1c0dc75",
+      "status": "installed"
+    },
+    ".kiro/steering/optimizacion-kiro.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.kiro/steering/optimizacion-kiro.md",
+      "installedChecksum": "f364220784afb67dcc276452d282b30aa25db02da18059c2bf702c0f67f1002d",
+      "templateChecksum": "f364220784afb67dcc276452d282b30aa25db02da18059c2bf702c0f67f1002d",
+      "projectChecksum": "f364220784afb67dcc276452d282b30aa25db02da18059c2bf702c0f67f1002d",
+      "status": "installed"
+    },
+    ".kiro/steering/seguridad-baseline.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.kiro/steering/seguridad-baseline.md",
+      "installedChecksum": "92462a45c6b98db015c982df0ae74990a33b55403ce992774fc5650c4004caa9",
+      "templateChecksum": "92462a45c6b98db015c982df0ae74990a33b55403ce992774fc5650c4004caa9",
+      "projectChecksum": "92462a45c6b98db015c982df0ae74990a33b55403ce992774fc5650c4004caa9",
+      "status": "installed"
+    },
+    ".kiro/steering/task-tracker-enforcement.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/.kiro/steering/task-tracker-enforcement.md",
+      "installedChecksum": "c61bcd0dfa3229de81eeae7e521eaa6138d22eb2a03c681ee1fa4059f52e46b7",
+      "templateChecksum": "c61bcd0dfa3229de81eeae7e521eaa6138d22eb2a03c681ee1fa4059f52e46b7",
+      "projectChecksum": "c61bcd0dfa3229de81eeae7e521eaa6138d22eb2a03c681ee1fa4059f52e46b7",
+      "status": "installed"
+    },
+    "docs/estandares-base-de-datos-oltp-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares-base-de-datos-oltp-intelix.md",
+      "installedChecksum": "53566f91bfa87a5fb14adc0109e291397ced6a6e258891b9b6b9447b5aa461c9",
+      "templateChecksum": "53566f91bfa87a5fb14adc0109e291397ced6a6e258891b9b6b9447b5aa461c9",
+      "projectChecksum": "53566f91bfa87a5fb14adc0109e291397ced6a6e258891b9b6b9447b5aa461c9",
+      "status": "installed"
+    },
+    "docs/estandares-base-de-datos.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares-base-de-datos.md",
+      "installedChecksum": "29f5806260b5c7e313c6b41d1dc563be5281a4ebcb2f0cd170876db02ee40399",
+      "templateChecksum": "29f5806260b5c7e313c6b41d1dc563be5281a4ebcb2f0cd170876db02ee40399",
+      "projectChecksum": "29f5806260b5c7e313c6b41d1dc563be5281a4ebcb2f0cd170876db02ee40399",
+      "status": "installed"
+    },
+    "docs/estandares-bridge-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares-bridge-intelix.md",
+      "installedChecksum": "4be2f23d2c2de0a0b0186eb39ab8ae854d5dac9822d9b013387713b07ff4637b",
+      "templateChecksum": "4be2f23d2c2de0a0b0186eb39ab8ae854d5dac9822d9b013387713b07ff4637b",
+      "projectChecksum": "4be2f23d2c2de0a0b0186eb39ab8ae854d5dac9822d9b013387713b07ff4637b",
+      "status": "installed"
+    },
+    "docs/estandares-datawarehouse-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares-datawarehouse-intelix.md",
+      "installedChecksum": "1178aec4e492ce01e7a2dc6e994ab01f5c388f13f5d69b9ba010e87f1a9b6111",
+      "templateChecksum": "1178aec4e492ce01e7a2dc6e994ab01f5c388f13f5d69b9ba010e87f1a9b6111",
+      "projectChecksum": "1178aec4e492ce01e7a2dc6e994ab01f5c388f13f5d69b9ba010e87f1a9b6111",
+      "status": "installed"
+    },
+    "docs/estandares-desarrollo-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares-desarrollo-intelix.md",
+      "installedChecksum": "712f9cb2a4fcd53f3e0fa6927609a254fa81a3888713c8cae0a3b3da360d2733",
+      "templateChecksum": "712f9cb2a4fcd53f3e0fa6927609a254fa81a3888713c8cae0a3b3da360d2733",
+      "projectChecksum": "712f9cb2a4fcd53f3e0fa6927609a254fa81a3888713c8cae0a3b3da360d2733",
+      "status": "installed"
+    },
+    "docs/estandares-lago-de-datos-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares-lago-de-datos-intelix.md",
+      "installedChecksum": "e4d5764af12008ee220bbaec28c9bd32bdb90db3d902409172f5c2ea8fa9c1bd",
+      "templateChecksum": "e4d5764af12008ee220bbaec28c9bd32bdb90db3d902409172f5c2ea8fa9c1bd",
+      "projectChecksum": "e4d5764af12008ee220bbaec28c9bd32bdb90db3d902409172f5c2ea8fa9c1bd",
+      "status": "installed"
+    },
+    "docs/estandares/estandares-desarrollo-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares/estandares-desarrollo-intelix.md",
+      "installedChecksum": "192bf4a01476ecf49f3713fa7a118fe6cfe922a7740dbd8fbc0ef92388051dde",
+      "templateChecksum": "192bf4a01476ecf49f3713fa7a118fe6cfe922a7740dbd8fbc0ef92388051dde",
+      "projectChecksum": "192bf4a01476ecf49f3713fa7a118fe6cfe922a7740dbd8fbc0ef92388051dde",
+      "status": "installed"
+    },
+    "docs/estandares/estandares-frontend-mayoreo.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares/estandares-frontend-mayoreo.md",
+      "installedChecksum": "fd1a8817ec3fb92b132bc1177829f44e376092c2ae4c1ab68a9f8b973cce4bb7",
+      "templateChecksum": "fd1a8817ec3fb92b132bc1177829f44e376092c2ae4c1ab68a9f8b973cce4bb7",
+      "projectChecksum": "fd1a8817ec3fb92b132bc1177829f44e376092c2ae4c1ab68a9f8b973cce4bb7",
+      "status": "installed"
+    },
+    "docs/estandares/estandares-mobile-kmp-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares/estandares-mobile-kmp-intelix.md",
+      "installedChecksum": "d4fa8c6b2a7f77fc9c1e06a459bf1e119dbea06da56a3b13dca4cc7554b124ee",
+      "templateChecksum": "d4fa8c6b2a7f77fc9c1e06a459bf1e119dbea06da56a3b13dca4cc7554b124ee",
+      "projectChecksum": "d4fa8c6b2a7f77fc9c1e06a459bf1e119dbea06da56a3b13dca4cc7554b124ee",
+      "status": "installed"
+    },
+    "docs/estandares/seguridad-baseline.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares/seguridad-baseline.md",
+      "installedChecksum": "ca294d4a5a1d85f5cfdd8ac92982fa5e1e71ebf8f196a4673aef7e7b1ede6d6f",
+      "templateChecksum": "ca294d4a5a1d85f5cfdd8ac92982fa5e1e71ebf8f196a4673aef7e7b1ede6d6f",
+      "projectChecksum": "ca294d4a5a1d85f5cfdd8ac92982fa5e1e71ebf8f196a4673aef7e7b1ede6d6f",
+      "status": "installed"
+    },
+    "docs/estandares/seguridad-equipo-intelix-v1.2.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estandares/seguridad-equipo-intelix-v1.2.md",
+      "installedChecksum": "43f3fc85be131497ef87ea5e05e9f1bbce0846f6b8e9b1e58cf1904ce0fcd841",
+      "templateChecksum": "43f3fc85be131497ef87ea5e05e9f1bbce0846f6b8e9b1e58cf1904ce0fcd841",
+      "projectChecksum": "43f3fc85be131497ef87ea5e05e9f1bbce0846f6b8e9b1e58cf1904ce0fcd841",
+      "status": "installed"
+    },
+    "docs/estrategia-control-versiones.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/estrategia-control-versiones.md",
+      "installedChecksum": "ec094a032d4c1916a79ce404a49341bbda31d2b3f64e4157b98ed882049fc1fc",
+      "templateChecksum": "ec094a032d4c1916a79ce404a49341bbda31d2b3f64e4157b98ed882049fc1fc",
+      "projectChecksum": "ec094a032d4c1916a79ce404a49341bbda31d2b3f64e4157b98ed882049fc1fc",
+      "status": "installed"
+    },
+    "docs/FUNCIONALIDADES_PRINCIPALES.html": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/FUNCIONALIDADES_PRINCIPALES.html",
+      "installedChecksum": "809d06649dec5f26d644e3de52e3617da6dc3ee6833328032db51af1d77624b6",
+      "templateChecksum": "809d06649dec5f26d644e3de52e3617da6dc3ee6833328032db51af1d77624b6",
+      "projectChecksum": "809d06649dec5f26d644e3de52e3617da6dc3ee6833328032db51af1d77624b6",
+      "status": "installed"
+    },
+    "docs/FUNCIONALIDADES_PRINCIPALES.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/FUNCIONALIDADES_PRINCIPALES.md",
+      "installedChecksum": "5e490fdfa3a5b738099d60a31e69841e5c8d5a64ca5bccae73a6310ff95c6f07",
+      "templateChecksum": "5e490fdfa3a5b738099d60a31e69841e5c8d5a64ca5bccae73a6310ff95c6f07",
+      "projectChecksum": "5e490fdfa3a5b738099d60a31e69841e5c8d5a64ca5bccae73a6310ff95c6f07",
+      "status": "installed"
+    },
+    "docs/guia-configuracion-gitlab.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guia-configuracion-gitlab.md",
+      "installedChecksum": "6712b2a366893af0149c745252750fa96ba055a506a7f64257f91f2c787e40c4",
+      "templateChecksum": "6712b2a366893af0149c745252750fa96ba055a506a7f64257f91f2c787e40c4",
+      "projectChecksum": "6712b2a366893af0149c745252750fa96ba055a506a7f64257f91f2c787e40c4",
+      "status": "installed"
+    },
+    "docs/guia-nuevo-proyecto-lider.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guia-nuevo-proyecto-lider.md",
+      "installedChecksum": "239b6b829fc4819c2e879fcdb3524501b7b01083c4aaaa9ad72978e2052bfc57",
+      "templateChecksum": "239b6b829fc4819c2e879fcdb3524501b7b01083c4aaaa9ad72978e2052bfc57",
+      "projectChecksum": "239b6b829fc4819c2e879fcdb3524501b7b01083c4aaaa9ad72978e2052bfc57",
+      "status": "installed"
+    },
+    "docs/guia-seguimiento-gitlab.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guia-seguimiento-gitlab.md",
+      "installedChecksum": "2ece7fc83b211dd35c02a65e3c572c4dde5434b3cbc6638437649f4f5d42da1f",
+      "templateChecksum": "2ece7fc83b211dd35c02a65e3c572c4dde5434b3cbc6638437649f4f5d42da1f",
+      "projectChecksum": "2ece7fc83b211dd35c02a65e3c572c4dde5434b3cbc6638437649f4f5d42da1f",
+      "status": "installed"
+    },
+    "docs/guides/archivos-administrados-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/archivos-administrados-intelix.md",
+      "installedChecksum": "3161859889460349b2da55aedfbf550732717f04854e4d778473ec9b834aef01",
+      "templateChecksum": "3161859889460349b2da55aedfbf550732717f04854e4d778473ec9b834aef01",
+      "projectChecksum": "3161859889460349b2da55aedfbf550732717f04854e4d778473ec9b834aef01",
+      "status": "installed"
+    },
+    "docs/guides/contrato-propiedad-instrucciones.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/contrato-propiedad-instrucciones.md",
+      "installedChecksum": "065b5a50ada293f1786f3077cef81f1fe4c622499c7b06e92e7dc0e2aca7976b",
+      "templateChecksum": "065b5a50ada293f1786f3077cef81f1fe4c622499c7b06e92e7dc0e2aca7976b",
+      "projectChecksum": "065b5a50ada293f1786f3077cef81f1fe4c622499c7b06e92e7dc0e2aca7976b",
+      "status": "installed"
+    },
+    "docs/guides/estimacion-multirrama.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/estimacion-multirrama.md",
+      "installedChecksum": "12c3fabb449fcb41c370952fd3c6b1875e74542d80a8619005ae627920eaa4a6",
+      "templateChecksum": "12c3fabb449fcb41c370952fd3c6b1875e74542d80a8619005ae627920eaa4a6",
+      "projectChecksum": "12c3fabb449fcb41c370952fd3c6b1875e74542d80a8619005ae627920eaa4a6",
+      "status": "installed"
+    },
+    "docs/guides/flujo-operativo-proyecto-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/flujo-operativo-proyecto-intelix.md",
+      "installedChecksum": "4443c791e5b642fbf19a6b85fb63a2b29361d08901a13fbb1f5646ccbb51f813",
+      "templateChecksum": "4443c791e5b642fbf19a6b85fb63a2b29361d08901a13fbb1f5646ccbb51f813",
+      "projectChecksum": "4443c791e5b642fbf19a6b85fb63a2b29361d08901a13fbb1f5646ccbb51f813",
+      "status": "installed"
+    },
+    "docs/guides/fuente-autorizada-plantilla-y-aidlc.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/fuente-autorizada-plantilla-y-aidlc.md",
+      "installedChecksum": "5417de961919bf2a618ad966abfdb07122cf432d4957981c8ec94d7cc6577b47",
+      "templateChecksum": "5417de961919bf2a618ad966abfdb07122cf432d4957981c8ec94d7cc6577b47",
+      "projectChecksum": "5417de961919bf2a618ad966abfdb07122cf432d4957981c8ec94d7cc6577b47",
+      "status": "installed"
+    },
+    "docs/guides/gobierno-iadlc-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/gobierno-iadlc-intelix.md",
+      "installedChecksum": "c6c49d0c330efc5891b91ec053f5bcbabd95dce4f314bf7394a972a33f2fcc37",
+      "templateChecksum": "c6c49d0c330efc5891b91ec053f5bcbabd95dce4f314bf7394a972a33f2fcc37",
+      "projectChecksum": "c6c49d0c330efc5891b91ec053f5bcbabd95dce4f314bf7394a972a33f2fcc37",
+      "status": "installed"
+    },
+    "docs/guides/guia-configuracion-steering-aidlc-manual.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/guia-configuracion-steering-aidlc-manual.md",
+      "installedChecksum": "191c95ddcded1e2a2ef89c047409f44827a32c61a7a8aa1df00b0b917669421c",
+      "templateChecksum": "191c95ddcded1e2a2ef89c047409f44827a32c61a7a8aa1df00b0b917669421c",
+      "projectChecksum": "191c95ddcded1e2a2ef89c047409f44827a32c61a7a8aa1df00b0b917669421c",
+      "status": "installed"
+    },
+    "docs/guides/guia-cross-account-aws.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/guia-cross-account-aws.md",
+      "installedChecksum": "370b7876a1115babf58eae890993483a5f9d1ec7617f7191f048564b53a4ce9d",
+      "templateChecksum": "370b7876a1115babf58eae890993483a5f9d1ec7617f7191f048564b53a4ce9d",
+      "projectChecksum": "370b7876a1115babf58eae890993483a5f9d1ec7617f7191f048564b53a4ce9d",
+      "status": "installed"
+    },
+    "docs/guides/guia-optimizar-kiro.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/guia-optimizar-kiro.md",
+      "installedChecksum": "61f78edf4b1245584f40a55d586aa7b8e4faa8574ced39cc0e89196ca875ffec",
+      "templateChecksum": "61f78edf4b1245584f40a55d586aa7b8e4faa8574ced39cc0e89196ca875ffec",
+      "projectChecksum": "61f78edf4b1245584f40a55d586aa7b8e4faa8574ced39cc0e89196ca875ffec",
+      "status": "installed"
+    },
+    "docs/guides/inception-iterations.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/inception-iterations.md",
+      "installedChecksum": "cc5fb1f67f21b7f35bb77d8de141c634929baca861d467776530a10b25ead41f",
+      "templateChecksum": "cc5fb1f67f21b7f35bb77d8de141c634929baca861d467776530a10b25ead41f",
+      "projectChecksum": "cc5fb1f67f21b7f35bb77d8de141c634929baca861d467776530a10b25ead41f",
+      "status": "installed"
+    },
+    "docs/guides/integracion-ci-aditiva.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/integracion-ci-aditiva.md",
+      "installedChecksum": "37b540566bae5e8649005806b1c9ce079101809c1a0bed0962f001b85b079654",
+      "templateChecksum": "37b540566bae5e8649005806b1c9ce079101809c1a0bed0962f001b85b079654",
+      "projectChecksum": "37b540566bae5e8649005806b1c9ce079101809c1a0bed0962f001b85b079654",
+      "status": "installed"
+    },
+    "docs/guides/matriz-soporte-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/matriz-soporte-intelix.md",
+      "installedChecksum": "fed2c7a74992ee72951ef678b45ab4d03bd087dbaafcf4ebc4f552791327c70b",
+      "templateChecksum": "fed2c7a74992ee72951ef678b45ab4d03bd087dbaafcf4ebc4f552791327c70b",
+      "projectChecksum": "fed2c7a74992ee72951ef678b45ab4d03bd087dbaafcf4ebc4f552791327c70b",
+      "status": "installed"
+    },
+    "docs/guides/migracion-estado-aidlc.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/migracion-estado-aidlc.md",
+      "installedChecksum": "5ab2cc7ecb1c26474b3de7e8942a1c01cbd17e0f2a2895fc64fcd55f951a5f2f",
+      "templateChecksum": "5ab2cc7ecb1c26474b3de7e8942a1c01cbd17e0f2a2895fc64fcd55f951a5f2f",
+      "projectChecksum": "5ab2cc7ecb1c26474b3de7e8942a1c01cbd17e0f2a2895fc64fcd55f951a5f2f",
+      "status": "installed"
+    },
+    "docs/guides/migracion-propiedad-agents-md.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/migracion-propiedad-agents-md.md",
+      "installedChecksum": "e4ef6be28288b62f9ea7bc1f121c510eb1a1122dc7df26e69b98e7f88b740868",
+      "templateChecksum": "e4ef6be28288b62f9ea7bc1f121c510eb1a1122dc7df26e69b98e7f88b740868",
+      "projectChecksum": "e4ef6be28288b62f9ea7bc1f121c510eb1a1122dc7df26e69b98e7f88b740868",
+      "status": "installed"
+    },
+    "docs/guides/path-with-discovery.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/path-with-discovery.md",
+      "installedChecksum": "a74ffde39451b6521b2824a334c5a08d683dda06665da3cdcd25eec4591ea387",
+      "templateChecksum": "a74ffde39451b6521b2824a334c5a08d683dda06665da3cdcd25eec4591ea387",
+      "projectChecksum": "a74ffde39451b6521b2824a334c5a08d683dda06665da3cdcd25eec4591ea387",
+      "status": "installed"
+    },
+    "docs/guides/path-without-discovery.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/path-without-discovery.md",
+      "installedChecksum": "fff9e9c6dfdf02af512441586a59a221b50c38f9aa6be45ac0a0d6027d19c105",
+      "templateChecksum": "fff9e9c6dfdf02af512441586a59a221b50c38f9aa6be45ac0a0d6027d19c105",
+      "projectChecksum": "fff9e9c6dfdf02af512441586a59a221b50c38f9aa6be45ac0a0d6027d19c105",
+      "status": "installed"
+    },
+    "docs/guides/perfiles-proyecto-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/perfiles-proyecto-intelix.md",
+      "installedChecksum": "35740ec0601db59af3d38ab6eec341e70a0435d4e93270ed8ddb9d3f3d4d9e7b",
+      "templateChecksum": "35740ec0601db59af3d38ab6eec341e70a0435d4e93270ed8ddb9d3f3d4d9e7b",
+      "projectChecksum": "35740ec0601db59af3d38ab6eec341e70a0435d4e93270ed8ddb9d3f3d4d9e7b",
+      "status": "installed"
+    },
+    "docs/guides/po-cheatsheet.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/po-cheatsheet.md",
+      "installedChecksum": "30a4508818eb4325e0027d2faa7eab1cda75d7c9ad73fbfcdeb672e753d26af7",
+      "templateChecksum": "30a4508818eb4325e0027d2faa7eab1cda75d7c9ad73fbfcdeb672e753d26af7",
+      "projectChecksum": "30a4508818eb4325e0027d2faa7eab1cda75d7c9ad73fbfcdeb672e753d26af7",
+      "status": "installed"
+    },
+    "docs/guides/primeros-pasos-intelix-cli.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/primeros-pasos-intelix-cli.md",
+      "installedChecksum": "c1ff61a9ed62433bdfd7b9adeca221f2fcab3c8ecabe73c633e2c936e270aefe",
+      "templateChecksum": "c1ff61a9ed62433bdfd7b9adeca221f2fcab3c8ecabe73c633e2c936e270aefe",
+      "projectChecksum": "c1ff61a9ed62433bdfd7b9adeca221f2fcab3c8ecabe73c633e2c936e270aefe",
+      "status": "installed"
+    },
+    "docs/guides/prompting-por-fase-aidlc.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/prompting-por-fase-aidlc.md",
+      "installedChecksum": "4b72058429fc9f596e52e8d5477654e49f8593d974d56810effe0ec6a24a174b",
+      "templateChecksum": "4b72058429fc9f596e52e8d5477654e49f8593d974d56810effe0ec6a24a174b",
+      "projectChecksum": "4b72058429fc9f596e52e8d5477654e49f8593d974d56810effe0ec6a24a174b",
+      "status": "installed"
+    },
+    "docs/guides/quality-gate-0.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/quality-gate-0.md",
+      "installedChecksum": "8ec5f7b6d491aa42fe93926a1b424697d1e85253cb409d5ff68e6ffa5deb0482",
+      "templateChecksum": "8ec5f7b6d491aa42fe93926a1b424697d1e85253cb409d5ff68e6ffa5deb0482",
+      "projectChecksum": "8ec5f7b6d491aa42fe93926a1b424697d1e85253cb409d5ff68e6ffa5deb0482",
+      "status": "installed"
+    },
+    "docs/guides/resolucion-layout-aidlc.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/resolucion-layout-aidlc.md",
+      "installedChecksum": "f9c618a50479c29c8cfa147e267f27fd3355de28cc722ed10472b8ba63bdc955",
+      "templateChecksum": "f9c618a50479c29c8cfa147e267f27fd3355de28cc722ed10472b8ba63bdc955",
+      "projectChecksum": "f9c618a50479c29c8cfa147e267f27fd3355de28cc722ed10472b8ba63bdc955",
+      "status": "installed"
+    },
+    "docs/guides/versionado-plantilla-intelix.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/guides/versionado-plantilla-intelix.md",
+      "installedChecksum": "d693b9482a4d09c3245d31aad1ecd38ffe281e7382702c0d1bc0e1ded55347e8",
+      "templateChecksum": "d693b9482a4d09c3245d31aad1ecd38ffe281e7382702c0d1bc0e1ded55347e8",
+      "projectChecksum": "d693b9482a4d09c3245d31aad1ecd38ffe281e7382702c0d1bc0e1ded55347e8",
+      "status": "installed"
+    },
+    "docs/protocolo-hotfixes.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/protocolo-hotfixes.md",
+      "installedChecksum": "7ba869ca72eef6a376a83105c9863557b418f53646e292383bb9b0774286df87",
+      "templateChecksum": "7ba869ca72eef6a376a83105c9863557b418f53646e292383bb9b0774286df87",
+      "projectChecksum": "7ba869ca72eef6a376a83105c9863557b418f53646e292383bb9b0774286df87",
+      "status": "installed"
+    },
+    "docs/README-solucion-base-de-datos.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/README-solucion-base-de-datos.md",
+      "installedChecksum": "7fc37a5e20809f686f6f4d2a9a34d90fe56bf9573e5e648d0f448b0f35fea4f2",
+      "templateChecksum": "7fc37a5e20809f686f6f4d2a9a34d90fe56bf9573e5e648d0f448b0f35fea4f2",
+      "projectChecksum": "7fc37a5e20809f686f6f4d2a9a34d90fe56bf9573e5e648d0f448b0f35fea4f2",
+      "status": "installed"
+    },
+    "docs/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/README.md",
+      "installedChecksum": "ba44bbae71e3a5e993139d63cd4797c034ae7a37abf01c44dc0ee15f847a30c3",
+      "templateChecksum": "ba44bbae71e3a5e993139d63cd4797c034ae7a37abf01c44dc0ee15f847a30c3",
+      "projectChecksum": "ba44bbae71e3a5e993139d63cd4797c034ae7a37abf01c44dc0ee15f847a30c3",
+      "status": "installed"
+    },
+    "docs/roles-y-accesos-gitlab.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/docs/roles-y-accesos-gitlab.md",
+      "installedChecksum": "cd32cb7f940d66b5bd4398fac4945ab91d56d2f9bdd3a44995e4deae160f3fa3",
+      "templateChecksum": "cd32cb7f940d66b5bd4398fac4945ab91d56d2f9bdd3a44995e4deae160f3fa3",
+      "projectChecksum": "cd32cb7f940d66b5bd4398fac4945ab91d56d2f9bdd3a44995e4deae160f3fa3",
+      "status": "installed"
+    },
+    "scripts/verificacion/analizador.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/analizador.js",
+      "installedChecksum": "3d56e4d919ece2fa3c3b2db2a86bed6c07f0d7b91cac43cb437f46fb57505246",
+      "templateChecksum": "3d56e4d919ece2fa3c3b2db2a86bed6c07f0d7b91cac43cb437f46fb57505246",
+      "projectChecksum": "3d56e4d919ece2fa3c3b2db2a86bed6c07f0d7b91cac43cb437f46fb57505246",
+      "status": "installed"
+    },
+    "scripts/verificacion/estandares/codigo.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/estandares/codigo.json",
+      "installedChecksum": "3f612c7735b2ea95c74fbd92f2c0bc71ca0558437c09429a9e85506eadf27be0",
+      "templateChecksum": "3f612c7735b2ea95c74fbd92f2c0bc71ca0558437c09429a9e85506eadf27be0",
+      "projectChecksum": "3f612c7735b2ea95c74fbd92f2c0bc71ca0558437c09429a9e85506eadf27be0",
+      "status": "installed"
+    },
+    "scripts/verificacion/estandares/devops.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/estandares/devops.json",
+      "installedChecksum": "7c3a92d536d693ea565b0259c303762c9ec437c63e11d98a7c68cba4264ec2d9",
+      "templateChecksum": "7c3a92d536d693ea565b0259c303762c9ec437c63e11d98a7c68cba4264ec2d9",
+      "projectChecksum": "7c3a92d536d693ea565b0259c303762c9ec437c63e11d98a7c68cba4264ec2d9",
+      "status": "installed"
+    },
+    "scripts/verificacion/estandares/infraestructura.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/estandares/infraestructura.json",
+      "installedChecksum": "b2b467f6b81ce43f7b6350d52b49e3c48bdc199f5d217498f7972efd55f32cb0",
+      "templateChecksum": "b2b467f6b81ce43f7b6350d52b49e3c48bdc199f5d217498f7972efd55f32cb0",
+      "projectChecksum": "b2b467f6b81ce43f7b6350d52b49e3c48bdc199f5d217498f7972efd55f32cb0",
+      "status": "installed"
+    },
+    "scripts/verificacion/estandares/movil.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/estandares/movil.json",
+      "installedChecksum": "890c488025a62795d47b0d79b8dba8962d00c19fdb4e249b39d6d5199d6ff7bc",
+      "templateChecksum": "890c488025a62795d47b0d79b8dba8962d00c19fdb4e249b39d6d5199d6ff7bc",
+      "projectChecksum": "890c488025a62795d47b0d79b8dba8962d00c19fdb4e249b39d6d5199d6ff7bc",
+      "status": "installed"
+    },
+    "scripts/verificacion/estandares/seguridad.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/estandares/seguridad.json",
+      "installedChecksum": "bb6329b241032e9e1d40f410c8c06faf0d3d5795fb0ec9b24fa42a9af9f503d8",
+      "templateChecksum": "bb6329b241032e9e1d40f410c8c06faf0d3d5795fb0ec9b24fa42a9af9f503d8",
+      "projectChecksum": "bb6329b241032e9e1d40f410c8c06faf0d3d5795fb0ec9b24fa42a9af9f503d8",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/aplicabilidad.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/aplicabilidad.js",
+      "installedChecksum": "e9e4917be4167a83c258433129734c3763fa5592755db5ec88edf741793bee7f",
+      "templateChecksum": "e9e4917be4167a83c258433129734c3763fa5592755db5ec88edf741793bee7f",
+      "projectChecksum": "e9e4917be4167a83c258433129734c3763fa5592755db5ec88edf741793bee7f",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/dictamen.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/dictamen.js",
+      "installedChecksum": "eb56e5eeec3c524489b37766d8ed472ee96eb028e721d789f4d51a1a15c901df",
+      "templateChecksum": "eb56e5eeec3c524489b37766d8ed472ee96eb028e721d789f4d51a1a15c901df",
+      "projectChecksum": "eb56e5eeec3c524489b37766d8ed472ee96eb028e721d789f4d51a1a15c901df",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/excepciones.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/excepciones.js",
+      "installedChecksum": "de8b53d72e73100c380dc86145b44b2da7ec5bdeca2a3d14a666a6753fe688bc",
+      "templateChecksum": "de8b53d72e73100c380dc86145b44b2da7ec5bdeca2a3d14a666a6753fe688bc",
+      "projectChecksum": "de8b53d72e73100c380dc86145b44b2da7ec5bdeca2a3d14a666a6753fe688bc",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/fs-scan.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/fs-scan.js",
+      "installedChecksum": "0918fd240c1c22da3b995ef13dcbbde68769c52bab47c893bf6675c949dd99ec",
+      "templateChecksum": "0918fd240c1c22da3b995ef13dcbbde68769c52bab47c893bf6675c949dd99ec",
+      "projectChecksum": "0918fd240c1c22da3b995ef13dcbbde68769c52bab47c893bf6675c949dd99ec",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/iam-comodines.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/iam-comodines.js",
+      "installedChecksum": "bc65ab549c702f29fe509e88a08b51562298d6379239972023e516cc24d0e4f5",
+      "templateChecksum": "bc65ab549c702f29fe509e88a08b51562298d6379239972023e516cc24d0e4f5",
+      "projectChecksum": "bc65ab549c702f29fe509e88a08b51562298d6379239972023e516cc24d0e4f5",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/identidad-motor.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/identidad-motor.js",
+      "installedChecksum": "f42edae51bea536fcf6f0cf5d5d1755206211de8aa9f5cfd18bd3eaa82a13de8",
+      "templateChecksum": "f42edae51bea536fcf6f0cf5d5d1755206211de8aa9f5cfd18bd3eaa82a13de8",
+      "projectChecksum": "f42edae51bea536fcf6f0cf5d5d1755206211de8aa9f5cfd18bd3eaa82a13de8",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/ingesta.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/ingesta.js",
+      "installedChecksum": "d35c71eb6471dde9e0a611530c1696f60097076cd0088ecbac3494aeea762e0d",
+      "templateChecksum": "d35c71eb6471dde9e0a611530c1696f60097076cd0088ecbac3494aeea762e0d",
+      "projectChecksum": "d35c71eb6471dde9e0a611530c1696f60097076cd0088ecbac3494aeea762e0d",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/jwt-integridad.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/jwt-integridad.js",
+      "installedChecksum": "78928a9cacb82ec7f4a1992b832d2f1866f4531316e1de5fbcc9fd2a46154381",
+      "templateChecksum": "78928a9cacb82ec7f4a1992b832d2f1866f4531316e1de5fbcc9fd2a46154381",
+      "projectChecksum": "78928a9cacb82ec7f4a1992b832d2f1866f4531316e1de5fbcc9fd2a46154381",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/linter-incremental.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/linter-incremental.js",
+      "installedChecksum": "91e00de66dc00b74d438bf849292971a77671a7ec3b462f9722acc1ef83798f6",
+      "templateChecksum": "91e00de66dc00b74d438bf849292971a77671a7ec3b462f9722acc1ef83798f6",
+      "projectChecksum": "91e00de66dc00b74d438bf849292971a77671a7ec3b462f9722acc1ef83798f6",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/mitigaciones.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/mitigaciones.js",
+      "installedChecksum": "38a2c46f37a331336aa54efa54c23d04f562214f378e042beb7f13a860baef4e",
+      "templateChecksum": "38a2c46f37a331336aa54efa54c23d04f562214f378e042beb7f13a860baef4e",
+      "projectChecksum": "38a2c46f37a331336aa54efa54c23d04f562214f378e042beb7f13a860baef4e",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/mitigaciones.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/mitigaciones.md",
+      "installedChecksum": "a6f19f585206d486c16c795ea49773d2bbdc764d5165b95a117d1fa3e91cf2ff",
+      "templateChecksum": "a6f19f585206d486c16c795ea49773d2bbdc764d5165b95a117d1fa3e91cf2ff",
+      "projectChecksum": "a6f19f585206d486c16c795ea49773d2bbdc764d5165b95a117d1fa3e91cf2ff",
+      "status": "installed"
+    },
+    "scripts/verificacion/lib/secretos-ia.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/lib/secretos-ia.js",
+      "installedChecksum": "1ea5d3b7211b6db80fac40b38aff37fd8b9fe7209e6f20b0f4669e7b393ad604",
+      "templateChecksum": "1ea5d3b7211b6db80fac40b38aff37fd8b9fe7209e6f20b0f4669e7b393ad604",
+      "projectChecksum": "1ea5d3b7211b6db80fac40b38aff37fd8b9fe7209e6f20b0f4669e7b393ad604",
+      "status": "installed"
+    },
+    "scripts/verificacion/README.md": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/README.md",
+      "installedChecksum": "63ba8e869544931905cb737c586ebfac91880cd115cee88caf95308c72025f14",
+      "templateChecksum": "63ba8e869544931905cb737c586ebfac91880cd115cee88caf95308c72025f14",
+      "projectChecksum": "63ba8e869544931905cb737c586ebfac91880cd115cee88caf95308c72025f14",
+      "status": "installed"
+    },
+    "scripts/verificacion/reportes/excepciones.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/reportes/excepciones.js",
+      "installedChecksum": "8b1ea5f60fca4af6a48dcd78804d560be50bbfa7e15681381335dd73e7f16b2b",
+      "templateChecksum": "8b1ea5f60fca4af6a48dcd78804d560be50bbfa7e15681381335dd73e7f16b2b",
+      "projectChecksum": "8b1ea5f60fca4af6a48dcd78804d560be50bbfa7e15681381335dd73e7f16b2b",
+      "status": "installed"
+    },
+    "scripts/verificacion/reportes/html.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/reportes/html.js",
+      "installedChecksum": "4136381b55c38f79cec03e6d365d438f5e34b9b618e450483911da67f438403d",
+      "templateChecksum": "4136381b55c38f79cec03e6d365d438f5e34b9b618e450483911da67f438403d",
+      "projectChecksum": "4136381b55c38f79cec03e6d365d438f5e34b9b618e450483911da67f438403d",
+      "status": "installed"
+    },
+    "scripts/verificacion/reportes/idiomas.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/reportes/idiomas.js",
+      "installedChecksum": "3c62e52c4cd36634cd9274f3acc5ce1060cbd500bd98eb32be272adef4796ce8",
+      "templateChecksum": "3c62e52c4cd36634cd9274f3acc5ce1060cbd500bd98eb32be272adef4796ce8",
+      "projectChecksum": "3c62e52c4cd36634cd9274f3acc5ce1060cbd500bd98eb32be272adef4796ce8",
+      "status": "installed"
+    },
+    "scripts/verificacion/reportes/logo-beconsult.png": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/reportes/logo-beconsult.png",
+      "installedChecksum": "d18c7bc3d4ad7d918c9f2b622f9e3864e37810004035130d69bd82b107c020c3",
+      "templateChecksum": "d18c7bc3d4ad7d918c9f2b622f9e3864e37810004035130d69bd82b107c020c3",
+      "projectChecksum": "d18c7bc3d4ad7d918c9f2b622f9e3864e37810004035130d69bd82b107c020c3",
+      "status": "installed"
+    },
+    "scripts/verificacion/reportes/markdown.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/reportes/markdown.js",
+      "installedChecksum": "2d4353cea1deb821fe99747eba4c17b2467cb518d6674b7ca4f3a7e1f39d3464",
+      "templateChecksum": "2d4353cea1deb821fe99747eba4c17b2467cb518d6674b7ca4f3a7e1f39d3464",
+      "projectChecksum": "2d4353cea1deb821fe99747eba4c17b2467cb518d6674b7ca4f3a7e1f39d3464",
+      "status": "installed"
+    },
+    "scripts/verificacion/umbrales.json": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/umbrales.json",
+      "installedChecksum": "09d23b6bf7e3c50fe992be700f0812d413cfa83ebbec32fc9b74d93cd473e8f3",
+      "templateChecksum": "09d23b6bf7e3c50fe992be700f0812d413cfa83ebbec32fc9b74d93cd473e8f3",
+      "projectChecksum": "09d23b6bf7e3c50fe992be700f0812d413cfa83ebbec32fc9b74d93cd473e8f3",
+      "status": "installed"
+    },
+    "scripts/verificacion/verificadores/codigo.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/verificadores/codigo.js",
+      "installedChecksum": "8e439023095ee4a3f4713549c874a17f47828ebff41f835dc6299bddec7e54e8",
+      "templateChecksum": "8e439023095ee4a3f4713549c874a17f47828ebff41f835dc6299bddec7e54e8",
+      "projectChecksum": "8e439023095ee4a3f4713549c874a17f47828ebff41f835dc6299bddec7e54e8",
+      "status": "installed"
+    },
+    "scripts/verificacion/verificadores/devops.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/verificadores/devops.js",
+      "installedChecksum": "d5bbe14f7428af91231ec79572904e699babd015a5cec27f610a21bbf4cfb1f8",
+      "templateChecksum": "d5bbe14f7428af91231ec79572904e699babd015a5cec27f610a21bbf4cfb1f8",
+      "projectChecksum": "d5bbe14f7428af91231ec79572904e699babd015a5cec27f610a21bbf4cfb1f8",
+      "status": "installed"
+    },
+    "scripts/verificacion/verificadores/infraestructura.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/verificadores/infraestructura.js",
+      "installedChecksum": "a3c0b17181965e9c34bea1d40dd6ddb2618c6a04905737149ae25b26af1eed0f",
+      "templateChecksum": "a3c0b17181965e9c34bea1d40dd6ddb2618c6a04905737149ae25b26af1eed0f",
+      "projectChecksum": "a3c0b17181965e9c34bea1d40dd6ddb2618c6a04905737149ae25b26af1eed0f",
+      "status": "installed"
+    },
+    "scripts/verificacion/verificadores/movil.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/verificadores/movil.js",
+      "installedChecksum": "d5c10bf25d9ad1de69d32615429702b1b98c74a21925d1ec61161c172b75d912",
+      "templateChecksum": "d5c10bf25d9ad1de69d32615429702b1b98c74a21925d1ec61161c172b75d912",
+      "projectChecksum": "d5c10bf25d9ad1de69d32615429702b1b98c74a21925d1ec61161c172b75d912",
+      "status": "installed"
+    },
+    "scripts/verificacion/verificadores/seguridad.js": {
+      "owner": "intelix",
+      "policy": "managed-copy",
+      "source": "templates/scripts/verificacion/verificadores/seguridad.js",
+      "installedChecksum": "cc56d7a83e7788c825acf55c9782b0e63c24478312a29ddc268a7360d5178ba9",
+      "templateChecksum": "cc56d7a83e7788c825acf55c9782b0e63c24478312a29ddc268a7360d5178ba9",
+      "projectChecksum": "cc56d7a83e7788c825acf55c9782b0e63c24478312a29ddc268a7360d5178ba9",
+      "status": "installed"
+    }
+  }
+}

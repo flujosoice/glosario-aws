@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nombre de la aplicación</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="componentes.css">
+</head>
+<body>
+  <!-- Sustituir data-marca, la ruta del logo y el alt por la empresa del proyecto
+       (.intelix/project-profile.json > organization.brand). La marca queda fija. -->
+  <div class="mayoreo" data-marca="mayoreo">
+    <header class="cabecera">
+      <img class="cabecera-logo" src="marcas/mayoreo/logo.svg" alt="Mayoreo">
+      <div>
+        <p class="cabecera-app">Nombre de la aplicación</p>
+        <p class="cabecera-contexto">Módulo de trabajo</p>
+      </div>
+      <p class="cabecera-marca nombre-marca">Mayoreo</p>
+    </header>
+
+    <main class="pagina">
+      <div class="pagina-encabezado">
+        <div>
+          <h1>Consulta</h1>
+          <p class="bajada">Reemplace este texto por el propósito de la pantalla.</p>
+        </div>
+        <button class="btn btn-primario" type="button">Acción principal</button>
+      </div>
+
+      <section class="tarjeta">
+        <form class="filtros">
+          <label class="campo">Cliente
+            <input type="text" placeholder="Nombre o código">
+          </label>
+          <label class="campo">Estado
+            <select>
+              <option>Todos</option>
+              <option>Aprobado</option>
+              <option>En proceso</option>
+              <option>Pendiente</option>
+              <option>Rechazado</option>
+            </select>
+          </label>
+          <button class="btn btn-secundario" type="button">Buscar</button>
+        </form>
+      </section>
+
+      <section class="tarjeta">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Operación</th>
+              <th>Cliente</th>
+              <th>Estado</th>
+              <th class="num">Monto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>OP-1024</td>
+              <td>Taller Central</td>
+              <td><span class="badge badge-exito">Aprobado</span></td>
+              <td class="num">1.250,00</td>
+            </tr>
+            <tr>
+              <td>OP-1023</td>
+              <td>Auto Repuestos Norte</td>
+              <td><span class="badge badge-proceso">En proceso</span></td>
+              <td class="num">890,40</td>
+            </tr>
+            <tr>
+              <td>OP-1022</td>
+              <td>Servicios del Este</td>
+              <td><span class="badge badge-pendiente">Pendiente</span></td>
+              <td class="num">2.140,00</td>
+            </tr>
+            <tr>
+              <td>OP-1021</td>
+              <td>Distribuidora Sol</td>
+              <td><span class="badge badge-error">Rechazado</span></td>
+              <td class="num">430,00</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

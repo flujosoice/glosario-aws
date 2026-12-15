@@ -1,0 +1,16 @@
+{
+  "_descripcion": "Configuracion central del proyecto compartida por las skills de estimacion, seguimiento y task-tracker. El codigo de solicitud es opcional durante la incepcion: si queda vacio se usa PENDIENTE-APROBACION en los artefactos hasta reemplazarlo por el codigo oficial.",
+
+  "code": "",
+  "name": "PENDIENTE-APROBACION-nombre-del-proyecto",
+
+  "_leader_nota": "Opcional. Lider del proyecto para la metadata de los reportes.",
+  "leader": "Nombre del lider",
+
+  "_country_nota": "Codigo ISO del pais base. VE carga feriados nacionales automaticamente. Para otro pais, declarar holidays con fechas YYYY-MM-DD validadas por el proyecto.",
+  "country": "VE",
+  "holidays": [],
+
+  "_clasificacion_nota": "Obligatoria. Clasificacion confirmada en la ficha de solicitud; controla las HH fijas del Acta de Cierre.",
+  "clasificacion": "mayor"
+}

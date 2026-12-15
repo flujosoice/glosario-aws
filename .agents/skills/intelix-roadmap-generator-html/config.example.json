@@ -1,0 +1,39 @@
+{
+  "_comment": "Configuración de ejemplo del Roadmap Generator HTML. Todas las claves son opcionales; las que empiezan por guion bajo son notas.",
+  "project_title": "Roadmap del proyecto",
+  "project_code": "EJEMPLO",
+  "company_name": "Beconsult INTELIX",
+  "flag_milestone": "Acta de Cierre",
+  "timeline_start": "2024-01-01",
+  "timeline_end": "2024-12-31",
+  "show_legend": true,
+  "show_risk_section": true,
+  "colors": {
+    "_note": "Colores #RRGGBB. completed, in_progress y not_started fijan el color de los tres estados originales.",
+    "timeline_base": "#00bdcf",
+    "progress_bar": "#2b6cb0",
+    "completed": "#28a745",
+    "in_progress": "#17a2b8",
+    "not_started": "#64748b",
+    "closing_zone": "#34d399",
+    "risk_high": "#dc3545",
+    "risk_medium": "#f59e0b",
+    "risk_low": "#28a745"
+  },
+  "layout": {
+    "_note": "Rangos: card_min_gap_px 8-64, max_lanes_per_side 1-6, name_max_lines 1-6, max_track_px 2000-30000.",
+    "card_min_gap_px": 16,
+    "max_lanes_per_side": 3,
+    "name_max_lines": 3,
+    "group_close_milestones": false,
+    "max_track_px": 12000
+  },
+  "milestone_settings": {
+    "_note": "max_name_length (8-200) recorta el nombre visible; el nombre completo queda en title y en el modal.",
+    "max_name_length": 40
+  },
+  "states": {
+    "_note": "Definición parcial: se fusiona con el catálogo por defecto.",
+    "en-pausa": { "color": "#b45309", "synonyms": ["en espera"] }
+  }
+}

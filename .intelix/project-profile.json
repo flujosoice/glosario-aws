@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "solutionType": "web-app",
+  "lifecycle": "existing",
+  "existingContext": {
+    "agenticStatus": "none",
+    "aidlcStatus": "none",
+    "aidlcVersion": null
+  },
+  "adoptionGoal": "adopt-intelix",
+  "infrastructure": [
+    "serverless",
+    "rds"
+  ],
+  "organization": {
+    "group": "mayoreo",
+    "brand": "mayoreo"
+  },
+  "capture": {
+    "mode": "interactive",
+    "complete": true
+  },
+  "createdAt": "2026-12-14T19:01:52.790Z"
+}

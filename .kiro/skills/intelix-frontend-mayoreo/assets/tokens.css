@@ -1,0 +1,96 @@
+/* Estándar de frontend Mayoreo 1.0
+   Valores canónicos: tokens.json
+   El proyecto consume estas variables. No se agregan hex sueltos en la pantalla. */
+
+.mayoreo {
+  --font-sans: "Myriad Pro", Myriad, "Segoe UI", sans-serif;
+  --color-accion: #cdde00;
+  --color-accion-activo: #b6c700;
+  --color-tinta: #1e1e1e;
+  --color-texto: #1e1e1e;
+  --color-texto-secundario: #545454;
+  --color-placeholder: #8a8d90;
+  --color-borde: #e4e4e4;
+  --color-superficie: #f4f5f6;
+  --color-fondo: #ffffff;
+  --color-exito: #157a3a;
+  --color-exito-fondo: #e5f6eb;
+  --color-proceso: #0b5f8a;
+  --color-proceso-fondo: #e7f5fb;
+  --color-pendiente: #8a5a00;
+  --color-pendiente-fondo: #fff4d6;
+  --color-error: #ba1a1a;
+  --color-error-fondo: #fdecec;
+  --marca-acento: #c7c7c6;
+  --marca-tinta: #1e1e1e;
+  --marca-barra: #1e1e1e;
+  --espacio-1: 4px;
+  --espacio-2: 8px;
+  --espacio-3: 12px;
+  --espacio-4: 16px;
+  --espacio-5: 24px;
+  --espacio-6: 32px;
+  --espacio-7: 48px;
+  --radio: 8px;
+  --texto-h1: 32px;
+  --texto-h1-linea: 40px;
+  --texto-h2: 24px;
+  --texto-h2-linea: 32px;
+  --texto-h3: 18px;
+  --texto-h3-linea: 24px;
+  --texto-cuerpo: 16px;
+  --texto-cuerpo-linea: 24px;
+  --texto-sm: 14px;
+  --texto-sm-linea: 20px;
+  --texto-caption: 12px;
+  --texto-caption-linea: 16px;
+  --sombra: 0 1px 2px rgba(30, 30, 30, 0.06);
+  color: var(--color-texto);
+  background: var(--color-superficie);
+  font-family: var(--font-sans);
+  font-size: var(--texto-cuerpo);
+  font-weight: 400;
+  line-height: var(--texto-cuerpo-linea);
+}
+
+.mayoreo[data-marca="mayoreo"] {
+  --marca-acento: #c7c7c6;
+  --marca-tinta: #1e1e1e;
+  --marca-barra: #1e1e1e;
+}
+
+.mayoreo[data-marca="beval"] {
+  --marca-acento: #cdde00;
+  --marca-tinta: #010101;
+  --marca-barra: #cdde00;
+}
+
+.mayoreo[data-marca="cofersa"] {
+  --marca-acento: #0ba2d8;
+  --marca-tinta: #1d1d1c;
+  --marca-barra: #0ba2d8;
+}
+
+.mayoreo[data-marca="febeca"] {
+  --marca-acento: #0ba2d8;
+  --marca-tinta: #010101;
+  --marca-barra: #0ba2d8;
+}
+
+.mayoreo[data-marca="mundipartes"] {
+  --marca-acento: #cdde00;
+  --marca-tinta: #010101;
+  --marca-barra: #cdde00;
+}
+
+.mayoreo[data-marca="prisma"] {
+  --marca-acento: #bbbdbf;
+  --marca-tinta: #010101;
+  --marca-barra: #010101;
+}
+
+.mayoreo[data-marca="sillaca"] {
+  --marca-acento: #e5077e;
+  --marca-tinta: #010101;
+  --marca-barra: #e5077e;
+}
